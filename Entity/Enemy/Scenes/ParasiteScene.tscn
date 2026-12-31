@@ -1,0 +1,147 @@
+[gd_scene load_steps=11 format=3 uid="uid://dvpolvt1dr8o0"]
+
+[ext_resource type="Script" path="res://Entity/Enemy/Variants/AnimatedEnemy.gd" id="1_86cxv"]
+[ext_resource type="Material" uid="uid://xdg3i3bmh4te" path="res://Visual Effects/Outline Material.tres" id="2_ynpgt"]
+[ext_resource type="Texture2D" uid="uid://p16omolcvvil" path="res://Art/Parasite/Parasite.png" id="3_aam4b"]
+[ext_resource type="Texture2D" uid="uid://dum5gx0us13hb" path="res://Art/Parasite/Spider.png" id="4_sd1uh"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_554un"]
+height = 20.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3ko4a"]
+radius = 12.0
+height = 40.0
+
+[sub_resource type="Animation" id="Animation_sfrgg"]
+resource_name = "Legs"
+length = 0.4
+loop_mode = 1
+step = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite/Legs:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [4, 5]
+}
+
+[sub_resource type="Animation" id="Animation_doykt"]
+resource_name = "Mandible"
+length = 0.4
+loop_mode = 1
+step = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite/Mandible:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [4, 5]
+}
+
+[sub_resource type="Animation" id="Animation_sdmj0"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite/Legs:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [4]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite/Mandible:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [4]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3s5p8"]
+_data = {
+"Legs": SubResource("Animation_sfrgg"),
+"Mandible": SubResource("Animation_doykt"),
+"RESET": SubResource("Animation_sdmj0")
+}
+
+[node name="Parasite" type="RigidBody2D"]
+mass = 0.2
+gravity_scale = 0.0
+script = ExtResource("1_86cxv")
+DAMAGE = 30.0
+ATTACK_COOLDOWN = 60.0
+DAMPING = 7.5
+SPEED = 125.0
+
+[node name="Navigation" type="NavigationAgent2D" parent="."]
+path_postprocessing = 1
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_554un")
+
+[node name="Area" type="Area2D" parent="."]
+
+[node name="Collision" type="CollisionShape2D" parent="Area"]
+shape = SubResource("CapsuleShape2D_3ko4a")
+
+[node name="Sprite" type="Node2D" parent="."]
+material = ExtResource("2_ynpgt")
+scale = Vector2(1.4, 1.4)
+
+[node name="Body" type="Sprite2D" parent="Sprite"]
+use_parent_material = true
+texture = ExtResource("3_aam4b")
+hframes = 2
+vframes = 3
+
+[node name="Eye" type="Sprite2D" parent="Sprite"]
+use_parent_material = true
+texture = ExtResource("3_aam4b")
+hframes = 2
+vframes = 3
+frame = 2
+
+[node name="Mandible" type="Sprite2D" parent="Sprite"]
+use_parent_material = true
+position = Vector2(0, 5.5)
+texture = ExtResource("4_sd1uh")
+hframes = 4
+vframes = 4
+frame = 4
+
+[node name="Legs" type="Sprite2D" parent="Sprite"]
+use_parent_material = true
+texture = ExtResource("3_aam4b")
+hframes = 2
+vframes = 3
+frame = 4
+
+[node name="Animations" type="AnimationPlayer" parent="Sprite"]
+root_node = NodePath("../..")
+libraries = {
+"": SubResource("AnimationLibrary_3s5p8")
+}
+
+[node name="Animations2" type="AnimationPlayer" parent="Sprite"]
+root_node = NodePath("../..")
+libraries = {
+"": SubResource("AnimationLibrary_3s5p8")
+}

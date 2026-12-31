@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://c5k2336pasx35"]
+
+[ext_resource type="Script" path="res://Limbs/Limb/IK Limb/Tentacle IK Limb/TentacleIKObjectd.gd" id="1_g584d"]
+
+[node name="TentacleIKNode" type="RigidBody2D"]
+script = ExtResource("1_g584d")
+repeats = 10

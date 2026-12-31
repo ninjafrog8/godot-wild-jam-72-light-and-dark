@@ -1,0 +1,176 @@
+[gd_scene load_steps=16 format=3 uid="uid://isci5gvmfpmi"]
+
+[ext_resource type="Script" path="res://Art/Tutorial/anim.gd" id="1_i0jwx"]
+[ext_resource type="Texture2D" uid="uid://pa5g70r1dytq" path="res://Art/Tutorial/Image.003.png" id="2_3mi85"]
+[ext_resource type="Texture2D" uid="uid://c0657dbdyashb" path="res://Art/Tutorial/mouse click.png" id="3_d55om"]
+[ext_resource type="Texture2D" uid="uid://bnsg1hc444r85" path="res://Art/Tutorial/Image.004.png" id="3_s13dq"]
+[ext_resource type="Texture2D" uid="uid://hj0ao0myhiv2" path="res://Art/Tutorial/Image.005.png" id="4_duhuk"]
+[ext_resource type="Texture2D" uid="uid://vvkjbfxmi5cd" path="res://Art/Tutorial/Image.006.png" id="5_smmo5"]
+[ext_resource type="Texture2D" uid="uid://oimcjjnn8os1" path="res://Art/Tutorial/Image.007.png" id="6_xugkq"]
+[ext_resource type="Texture2D" uid="uid://bna76y0oo4b76" path="res://Art/Tutorial/Image.009.png" id="7_3lvar"]
+[ext_resource type="Texture2D" uid="uid://cvnsdnyw76jhl" path="res://Art/Tutorial/Image.008.png" id="8_38eg7"]
+[ext_resource type="Texture2D" uid="uid://cwjw58omm2fj7" path="res://Art/Tutorial/Image.010.png" id="8_men0m"]
+[ext_resource type="Texture2D" uid="uid://jvyot2uxxi10" path="res://Art/Tutorial/Image.011.png" id="9_vcwib"]
+[ext_resource type="Texture2D" uid="uid://xutlm4d65q5t" path="res://Art/Tutorial/Image.012.png" id="10_0eg8t"]
+[ext_resource type="Texture2D" uid="uid://y0qjs3ockga" path="res://Art/Tutorial/Image.013.png" id="11_f80xm"]
+[ext_resource type="Texture2D" uid="uid://t34hysh8qr4o" path="res://Art/Tutorial/Image.014.png" id="12_m7gce"]
+[ext_resource type="Texture2D" uid="uid://c71y70w1r3top" path="res://Art/Tutorial/Image.016.png" id="15_7886y"]
+
+[node name="Animation" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_i0jwx")
+
+[node name="CenterContainer" type="Control" parent="."]
+layout_mode = 1
+anchor_left = 0.1
+anchor_top = 0.1
+anchor_right = 0.9
+anchor_bottom = 0.9
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TabContainer" type="TabContainer" parent="CenterContainer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+current_tab = 0
+tabs_visible = false
+
+[node name="1" type="TextureRect" parent="CenterContainer/TabContainer"]
+layout_mode = 2
+texture = ExtResource("2_3mi85")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="CenterContainer/TabContainer/1"]
+z_index = 3
+position = Vector2(33, 31)
+scale = Vector2(2, 2)
+texture = ExtResource("3_d55om")
+
+[node name="2" type="TextureRect" parent="CenterContainer/TabContainer"]
+visible = false
+layout_mode = 2
+texture = ExtResource("3_s13dq")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 1
+
+[node name="3" type="TextureRect" parent="CenterContainer/TabContainer"]
+visible = false
+layout_mode = 2
+texture = ExtResource("4_duhuk")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 2
+
+[node name="4" type="TextureRect" parent="CenterContainer/TabContainer"]
+visible = false
+layout_mode = 2
+texture = ExtResource("5_smmo5")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 3
+
+[node name="5" type="TextureRect" parent="CenterContainer/TabContainer"]
+visible = false
+layout_mode = 2
+texture = ExtResource("6_xugkq")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 4
+
+[node name="6" type="TextureRect" parent="CenterContainer/TabContainer"]
+visible = false
+layout_mode = 2
+texture = ExtResource("8_38eg7")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 5
+
+[node name="7" type="TextureRect" parent="CenterContainer/TabContainer"]
+visible = false
+layout_mode = 2
+texture = ExtResource("7_3lvar")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 6
+
+[node name="8" type="TextureRect" parent="CenterContainer/TabContainer"]
+visible = false
+layout_mode = 2
+texture = ExtResource("8_men0m")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 7
+
+[node name="Sprite2D" type="Sprite2D" parent="CenterContainer/TabContainer/8"]
+z_index = 3
+position = Vector2(33, 31)
+scale = Vector2(2, 2)
+texture = ExtResource("3_d55om")
+
+[node name="9" type="TextureRect" parent="CenterContainer/TabContainer"]
+visible = false
+layout_mode = 2
+texture = ExtResource("9_vcwib")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 8
+
+[node name="10" type="TextureRect" parent="CenterContainer/TabContainer"]
+visible = false
+layout_mode = 2
+texture = ExtResource("10_0eg8t")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 9
+
+[node name="11" type="TextureRect" parent="CenterContainer/TabContainer"]
+visible = false
+layout_mode = 2
+texture = ExtResource("11_f80xm")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 10
+
+[node name="12" type="TextureRect" parent="CenterContainer/TabContainer"]
+visible = false
+layout_mode = 2
+texture = ExtResource("12_m7gce")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 11
+
+[node name="13" type="TextureRect" parent="CenterContainer/TabContainer"]
+visible = false
+layout_mode = 2
+texture = ExtResource("15_7886y")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 12
+
+[node name="Sprite2D" type="Sprite2D" parent="CenterContainer/TabContainer/13"]
+z_index = 3
+position = Vector2(33, 31)
+scale = Vector2(2, 2)
+texture = ExtResource("3_d55om")
+
+[node name="Back" type="ColorRect" parent="."]
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.491568, 0.396735, 0.298727, 1)

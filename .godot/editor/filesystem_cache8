@@ -1,0 +1,227 @@
+fc8a56933c4b1c8d796fdb8f7a9f9475
+::res://::1741025574
+export_presets.cfg::TextFile::-1::1724112912::0::1::::<><>::
+icon.svg::CompressedTexture2D::1721835335506609161::1724070258::1739370998::1::::<><>::
+::res://Art/::1739370999
+Arrow.png::CompressedTexture2D::7197323283548996529::1724026778::1739370998::1::::<><>::
+Arrow_icon.png::CompressedTexture2D::8049492991683255686::1724026778::1739370998::1::::<><>::
+fire.png::CompressedTexture2D::8954882941880415182::1724026779::1739370998::1::::<><>::
+fire_icon.png::CompressedTexture2D::406851903627756025::1724026779::1739370998::1::::<><>::
+icon.svg::CompressedTexture2D::8251512887221916577::1724026779::1739370998::1::::<><>::
+leaves.jpg::CompressedTexture2D::2609301185553021323::1724026780::1739370999::1::::<><>::
+Light Map.png::CompressedTexture2D::5549682050971865919::1724026780::1739370998::1::::<><>::
+movement.png::CompressedTexture2D::1250110997922633734::1724026780::1739370998::1::::<><>::
+Page.png::CompressedTexture2D::2695246128699864984::1724026780::1739370998::1::::<><>::
+Pause.png::CompressedTexture2D::8369668700250868752::1724026780::1739370998::1::::<><>::
+Perlin Noise.png::CompressedTexture2D::7226583152835908923::1724026780::1739370998::1::::<><>::
+shadow death.png::CompressedTexture2D::4533161231122855969::1724026780::1739370998::1::::<><>::
+shadow fire.png::CompressedTexture2D::6269866290084248186::1724026781::1739370998::1::::<><>::
+snowball.png::CompressedTexture2D::6953874399514395946::1724026781::1739370998::1::::<><>::
+snowball_icon.png::CompressedTexture2D::859393228328738072::1724026781::1739370998::1::::<><>::
+::res://Art/Font/::1739370998
+font.tres::LabelSettings::6579410212545753026::1724063628::0::1::::<><>::uid://vw42l6ua2t6g::::res://Art/Font/PixelifySans-Bold.ttf
+PixelifySans-Bold.ttf::FontFile::5470272097159781479::1724026781::1739370998::1::::<><>::
+PixelifySans-Medium.ttf::FontFile::3580649586450051698::1724026781::1739370998::1::::<><>::
+PixelifySans-Regular.ttf::FontFile::2751055819453365524::1724026782::1739370998::1::::<><>::
+PixelifySans-SemiBold.ttf::FontFile::1682185375871628357::1724026782::1739370998::1::::<><>::
+PixelifySans-VariableFont_wght.ttf::FontFile::2802461466619981084::1724026782::1739370998::1::::<><>::
+::res://Art/Icons/::1739370999
+empty.png::CompressedTexture2D::1915775611345888966::1724026782::1739370999::1::::<><>::
+freeze_icon.png::CompressedTexture2D::3679633634092354783::1724026782::1739370999::1::::<><>::
+magnet_icon.png::CompressedTexture2D::363709951001152113::1724026783::1739370999::1::::<><>::
+sword_icon.png::CompressedTexture2D::8759424112939137712::1724026783::1739370999::1::::<><>::
+void_icon.png::CompressedTexture2D::793705094755355241::1724026783::1739370999::1::::<><>::
+::res://Art/Objects/::1739370999
+explosion.png::CompressedTexture2D::3994857154095237928::1724026783::1739370999::1::::<><>::
+explosion_icon1.png::CompressedTexture2D::8471625560934618616::1724026783::1739370999::1::::<><>::
+explosion_icon2.png::CompressedTexture2D::223239879242040412::1724026783::1739370999::1::::<><>::
+explosion_icon3.png::CompressedTexture2D::6360970886468458468::1724026784::1739370999::1::::<><>::
+explosion_icon.png::CompressedTexture2D::4135178739385299894::1724026783::1739370999::1::::<><>::
+ice_blast.png::CompressedTexture2D::3867371861931179701::1724026784::1739370999::1::::<><>::
+sword.png::CompressedTexture2D::2421319746961337859::1724026784::1739370999::1::::<><>::
+::res://Art/Parasite/::1739370999
+Parasite.png::CompressedTexture2D::7027868216709026803::1724026784::1739370999::1::::<><>::
+Spider.png::CompressedTexture2D::6671389935754203479::1724026784::1739370999::1::::<><>::
+walker.png::CompressedTexture2D::3905966157457922152::1724026784::1739370998::1::::<><>::
+wizard.png::CompressedTexture2D::1306726975224148461::1724026785::1739370998::1::::<><>::
+wizard_directional.png::CompressedTexture2D::3139069843048811284::1724026785::1739370998::1::::<><>::
+::res://Art/Sound/::1739371000
+Background.wav::AudioStreamWAV::3303184812146695622::1724026785::1739371000::1::::<><>::
+Damage.wav::AudioStreamWAV::6698714598784948496::1724026785::1739370999::1::::<><>::
+heartbtea.wav::AudioStreamWAV::9179731689339369629::1724026785::1739370999::1::::<><>::
+Intro.wav::AudioStreamWAV::2493478410711218133::1724026786::1739370999::1::::<><>::
+LoopedAudio2D.gd::GDScript::-1::1724026786::0::1::::LoopedAudio2D<>AudioStreamPlayer2D<>::
+Magic1.wav::AudioStreamWAV::1867689546934976008::1724026786::1739370999::1::::<><>::
+MusicLoop.gd::GDScript::-1::1724026786::0::1::::LoopedAudio<>AudioStreamPlayer<>::
+No ammo.ogg::AudioStreamOggVorbis::4384244690267447227::1724026786::1739370998::1::::<><>::
+Tension.wav::AudioStreamWAV::7568061295764362175::1724026788::1739371000::1::::<><>::
+Voice2.wav::AudioStreamWAV::3620138416639032566::1724026789::1739370999::1::::<><>::
+Voice.wav::AudioStreamWAV::3185827483373365563::1724026788::1739370999::1::::<><>::
+::res://Art/Tutorial/::1739370999
+after spell.PNG::CompressedTexture2D::8179311171319590558::1724026789::1739370999::1::::<><>::
+anim.gd::GDScript::-1::1724079113::0::1::::<>Control<>::
+arrow_symbol.png::CompressedTexture2D::2169468806709912333::1724026789::1739370999::1::::<><>::
+aswd2.png::CompressedTexture2D::1264338425159141693::1724026789::1739370999::1::::<><>::
+aswd3.png::CompressedTexture2D::5609974776510341033::1724026789::1739370999::1::::<><>::
+before select spell.PNG::CompressedTexture2D::4514510007696229831::1724026789::1739370999::1::::<><>::
+dash.PNG::CompressedTexture2D::2405944274657925144::1724026790::1739370999::1::::<><>::
+Help.gd::GDScript::-1::1724079233::0::1::::<>Control<>::
+help.tscn::PackedScene::3248736368306596242::1724111114::0::1::::<><>::res://Art/Tutorial/Help.gd<>uid://bc47wsqycgop3::::res://Art/Tutorial/movement_img.PNG<>uid://bajpsyul5dkay::::res://Art/Tutorial/dash.PNG<>uid://cl6rp2qcet8th::::res://Art/Tutorial/aswd3.png<>uid://b5k4k5hbyqj7d::::res://Art/Tutorial/before select spell.PNG<>uid://c00d6phykfcja::::res://Art/Font/font.tres<>uid://cicjcyrcahll5::::res://Art/Tutorial/spacebar.png<>uid://c2j4bs3clobyc::::res://Art/Tutorial/select spell.PNG<>uid://dosecblorweve::::res://Art/Tutorial/after spell.PNG<>uid://c0657dbdyashb::::res://Art/Tutorial/mouse click.png<>uid://sapp7lc7unon::::res://Art/Tutorial/aswd2.png<>uid://b4dd6oy3kgwls::::res://Art/Tutorial/mouse no_click.png<>uid://5553mowu1vv6::::res://Art/Tutorial/arrow_symbol.png
+Image.001.png::CompressedTexture2D::6450125287009177263::1724110506::1739370999::1::::<><>::
+Image.002.png::CompressedTexture2D::3453341158629198804::1724110506::1739370999::1::::<><>::
+Image.003.png::CompressedTexture2D::1054666599291517326::1724110506::1739370999::1::::<><>::
+Image.004.png::CompressedTexture2D::3336445555269325596::1724110506::1739370999::1::::<><>::
+Image.005.png::CompressedTexture2D::511420004596520957::1724110506::1739370998::1::::<><>::
+Image.006.png::CompressedTexture2D::1517940952615516255::1724110507::1739370998::1::::<><>::
+Image.007.png::CompressedTexture2D::999891495688676718::1724110507::1739370998::1::::<><>::
+Image.008.png::CompressedTexture2D::6274742978761599317::1724110507::1739370998::1::::<><>::
+Image.009.png::CompressedTexture2D::3300875254203561259::1724110507::1739370998::1::::<><>::
+Image.010.png::CompressedTexture2D::6336966430327606654::1724110507::1739370998::1::::<><>::
+Image.011.png::CompressedTexture2D::676534775112340757::1724110507::1739370998::1::::<><>::
+Image.012.png::CompressedTexture2D::1656804900609918159::1724110507::1739370998::1::::<><>::
+Image.013.png::CompressedTexture2D::51092065426696292::1724110507::1739370998::1::::<><>::
+Image.014.png::CompressedTexture2D::1393165188313530268::1724110508::1739370998::1::::<><>::
+Image.015.png::CompressedTexture2D::3917269390839464404::1724110508::1739370998::1::::<><>::
+Image.016.png::CompressedTexture2D::7074073886914756839::1724110508::1739370998::1::::<><>::
+mouse click.png::CompressedTexture2D::6593436983184069591::1724026790::1739370998::1::::<><>::
+mouse no_click.png::CompressedTexture2D::4428328566735595568::1724026790::1739370998::1::::<><>::
+movement.PNG::CompressedTexture2D::2602754411513410102::1724026790::1739370998::1::::<><>::
+movement_img.PNG::CompressedTexture2D::2588648528301882530::1724026790::1739370998::1::::<><>::
+select spell.PNG::CompressedTexture2D::6688283112764695830::1724026791::1739370999::1::::<><>::
+spacebar.png::CompressedTexture2D::5339032183434526328::1724026791::1739370998::1::::<><>::
+::res://Effects/::1735117330
+AbstractEffect.gd::GDScript::-1::1724026791::0::1::::AbstractEffect<>RefCounted<>::
+::res://Effects/Variants/::1735117330
+CorruptionEffect.gd::GDScript::-1::1724026791::0::1::::CorruptionEffect<>AbstractEffect<>::
+DefenseEffect.gd::GDScript::-1::1724026791::0::1::::DefenseEffect<>AbstractEffect<>::
+FireEffect.gd::GDScript::-1::1724026791::0::1::::FireEffect<>AbstractEffect<>::
+FreezeEffect.gd::GDScript::-1::1724026792::0::1::::FreezeEffect<>AbstractEffect<>::
+PushEffect.gd::GDScript::-1::1724026792::0::1::::PushEffect<>AbstractEffect<>::
+SimpleSpeedEffect.gd::GDScript::-1::1724026792::0::1::::SimpleSpeedEffect<>AbstractEffect<>::
+StunEffect.gd::GDScript::-1::1724026792::0::1::::StunEffect<>AbstractEffect<>::
+VoidEffect.gd::GDScript::-1::1724026792::0::1::::VoidEffect<>AbstractEffect<>::
+Weakness.gd::GDScript::-1::1724026792::0::1::::WeaknessEffect<>AbstractEffect<>::
+::res://Entity/::1735117330
+EntityObject.gd::GDScript::-1::1724026792::0::1::::EntityObject<>RigidBody2D<>::
+::res://Entity/Enemy/::1735117330
+EnemyScript.gd::GDScript::-1::1724066163::0::1::::EnemyEntity<>EntityObject<>::
+::res://Entity/Enemy/Scenes/::1735117330
+EnemyScene.tscn::PackedScene::2257930733959999800::1724070122::0::1::::<><>::res://Entity/Enemy/EnemyScript.gd
+IKBody.tscn::PackedScene::8633475229623182731::1724026792::0::1::::<><>::uid://xdg3i3bmh4te::::res://Visual Effects/Outline Material.tres<>res://IK/Entity/Body/CrawlerBody/WalkerBody.gd<>res://IK/Limbs/Limb/IK Limb/Leg IK Limb/LegIKObject.gd<>uid://cg0a3w350jvsy::::res://IK/Limbs/Bone/BoneNode.tscn<>res://IK/Limbs/Bone/resource/Textured Line Bone Resource.gd<>res://IK/Limbs/Limb/LimbObject.gd<>res://IK/Limbs/Bone/resource/Textured Bone Resource.gd<>res://IK/Limbs/Bone/resource/Formated Texture Resource.gd<>uid://brdgdp6aiwcft::::res://Art/Parasite/walker.png
+ParasiteScene.tscn::PackedScene::8665064248948238001::1724070123::0::1::::<><>::res://Entity/Enemy/Variants/AnimatedEnemy.gd<>uid://xdg3i3bmh4te::::res://Visual Effects/Outline Material.tres<>uid://p16omolcvvil::::res://Art/Parasite/Parasite.png<>uid://dum5gx0us13hb::::res://Art/Parasite/Spider.png
+SpiderScene.tscn::PackedScene::4199550989828820822::1724070123::0::1::::<><>::res://Entity/Enemy/Variants/AnimatedEnemy.gd<>uid://xdg3i3bmh4te::::res://Visual Effects/Outline Material.tres<>uid://dum5gx0us13hb::::res://Art/Parasite/Spider.png
+WalkerScene.tscn::PackedScene::9118087652525636280::1724070121::0::1::::<><>::res://Entity/Enemy/Variants/WalkerScript.gd
+::res://Entity/Enemy/Variants/::1735117330
+AnimatedEnemy.gd::GDScript::-1::1724026793::0::1::::AnimatedEnemy<>EnemyEntity<>::
+WalkerScript.gd::GDScript::-1::1724065315::0::1::::WalkerEnemy<>EnemyEntity<>::
+::res://Entity/Player/::1739476558
+DeleteSound.gd::GDScript::-1::1724026793::0::1::::<>AudioStreamPlayer<>::
+PlayerScene.tscn::PackedScene::4937450917564430031::1724070122::0::1::::<><>::res://Entity/Player/PlayerScript.gd<>uid://m1qjgnpg6qde::::res://Art/Light Map.png<>res://World/Camera.gd<>uid://dlp5hycmrjd2l::::res://Art/Parasite/wizard.png<>uid://b3kyoey5qyvnf::::res://Art/shadow fire.png<>res://Entity/Player/SoundEffects.gd<>uid://dpin854oi4g7k::::res://Art/Sound/Background.wav<>res://Art/Sound/MusicLoop.gd<>uid://w4fhxxwkeb60::::res://Art/Sound/Tension.wav<>uid://bt6ejxdjvl7eg::::res://Art/Sound/heartbtea.wav<>res://Entity/Player/DeleteSound.gd
+PlayerScript.gd::GDScript::-1::1739476558::0::1::::PlayerEntity<>EntityObject<>::
+SoundEffects.gd::GDScript::-1::1724026793::0::1::::<>Node<>::
+::res://Global Classes/::1735117330
+360_rotation.gd::GDScript::-1::1724026793::0::1::::Rotation_360<>RefCounted<>::
+MathSuperclass.gd::GDScript::-1::1724026793::0::1::::MathSuperclass<>RefCounted<>::
+py.gd::GDScript::-1::1724026794::0::1::::PythonSuperclass<>RefCounted<>::
+::res://IK/::1735117330
+Limb_Testing.gd::GDScript::-1::1724026794::0::1::::<>Node2D<>::
+Limb_Testing.tscn::PackedScene::4379924304856239918::1724070124::0::1::::<><>::res://IK/Limbs/Limb/IK Limb/Leg IK Limb/LegIKObject.gd<>uid://cg0a3w350jvsy::::res://IK/Limbs/Bone/BoneNode.tscn<>res://IK/Entity/Body/CrawlerBody/Crawler Body Object.gd<>res://IK/Limbs/Limb/LimbObject.gd<>res://IK/Limbs/Bone/resource/Textured Line Bone Resource.gd<>res://IK/Limbs/Bone/resource/Textured Bone Resource.gd<>res://IK/Limbs/Bone/resource/Formated Texture Resource.gd<>uid://p16omolcvvil::::res://Art/Parasite/Parasite.png<>res://IK/Limbs/Step Cast/Stepping Target Raycast.gd<>res://IK/Limbs/Step Cast/Step Target Raycast Resource.gd
+::res://IK/Entity/::1735117330
+::res://IK/Entity/AI/::1735117330
+::res://IK/Entity/AI/Decision Making/::1735117330
+::res://IK/Entity/AI/Pathfinding/::1735117330
+::res://IK/Entity/AI/Sensors/::1735117330
+::res://IK/Entity/Body/::1735117330
+Body Object.gd::GDScript::-1::1724026794::0::1::::AbstractBodyObject<>Node2D<>::
+::res://IK/Entity/Body/CrawlerBody/::1735117330
+Crawler Body Object.gd::GDScript::-1::1724026794::0::1::::CrawlerBodyObject<>AbstractBodyObject<>::
+WalkerBody.gd::GDScript::-1::1724026794::0::1::::WalkerBodyObject<>AbstractBodyObject<>::
+::res://IK/Entity/Interactions/::1735117330
+::res://IK/Limbs/::1735117330
+::res://IK/Limbs/Bone/::1735117330
+BoneNode.tscn::PackedScene::5245635075460304488::1724070123::0::1::::<><>::res://IK/Limbs/Bone/BoneObject.gd
+BoneObject.gd::GDScript::-1::1724026795::0::1::::BoneObject<>RigidBody2D<>::
+::res://IK/Limbs/Bone/resource/::1735117330
+Formated Texture Resource.gd::GDScript::-1::1724026795::0::1::::FormatedTextureResource<>Resource<>::
+Lined Bone Resource.gd::GDScript::-1::1724026795::0::1::::LinedBoneResource<>SimpleBoneResource<>::
+Simple Bone Resource.gd::GDScript::-1::1724026795::0::1::::SimpleBoneResource<>Resource<>::
+Textured Bone Resource.gd::GDScript::-1::1724026795::0::1::::TexturedBoneResource<>SimpleBoneResource<>::
+Textured Line Bone Resource.gd::GDScript::-1::1724026795::0::1::::TexturedLineBoneResource<>LinedBoneResource<>::
+::res://IK/Limbs/Limb/::1735117330
+LimbNode.tscn::PackedScene::3451637356862994445::1724070123::0::1::::<><>::res://IK/Limbs/Limb/LimbObject.gd
+LimbObject.gd::GDScript::-1::1724026795::0::1::::LimbObject<>RigidBody2D<>::
+::res://IK/Limbs/Limb/IK Limb/::1735117330
+AbstractIKNode.tscn::PackedScene::298704156119393429::1724070123::0::1::::<><>::res://IK/Limbs/Limb/IK Limb/AbstractIKObject.gd
+AbstractIKObject.gd::GDScript::-1::1724026795::0::1::::AbstractIKLimbObject<>LimbObject<>::
+FABRIK Bone.gd::GDScript::-1::1724026796::0::1::::FABRIK_Point<>RefCounted<>::
+::res://IK/Limbs/Limb/IK Limb/2 Bone IK Limb/::1735117330
+::res://IK/Limbs/Limb/IK Limb/Flexible IK Limb/::1735117330
+::res://IK/Limbs/Limb/IK Limb/Leg IK Limb/::1735117330
+LegIKObject.gd::GDScript::-1::1724026796::0::1::::LegIKLimbObject<>AbstractIKLimbObject<>::
+StepObject.gd::GDScript::-1::1724026796::0::1::::StepObject<>RefCounted<>::
+::res://IK/Limbs/Limb/IK Limb/Tentacle IK Limb/::1735117330
+TentacleIKNode.tscn::PackedScene::6900841334326810338::1724026796::0::1::::<><>::res://Limbs/Limb/IK Limb/Tentacle IK Limb/TentacleIKObjectd.gd
+TentacleIKObjectd.gd::GDScript::-1::1724066070::0::1::::TentacleIKLimbObject__<>AbstractIKLimbObject<>::
+::res://IK/Limbs/Step Cast/::1735117330
+debug_icon.gd::GDScript::-1::1724065629::0::1::::debug_icon<>Sprite2D<>::
+Step Cast Object.gd::GDScript::-1::1724026796::0::1::::StepCastObject<>Node2D<>::
+Step Target Raycast Resource.gd::GDScript::-1::1724026796::0::1::::SteppingTargetRaycastResource<>Resource<>::
+Stepping Target Raycast.gd::GDScript::-1::1724026796::0::1::::SteppingTargetRaycast<>Node2D<>::
+::res://Projectile/::1735117330
+AnimatedProjectile.gd::GDScript::-1::1724026796::0::1::::AnimatedProjectile<>InstancedProjectile<>::
+InstancedProjectile.gd::GDScript::-1::1724026797::0::1::::InstancedProjectile<>AbstractProjectile<>::
+ProjectileObject.gd::GDScript::-1::1724026797::0::1::::AbstractProjectile<>CharacterBody2D<>::
+::res://Projectile/Variants/::1735117330
+::res://Projectile/Variants/Arrow/::1735117330
+ArrowProjectileScene.tscn::PackedScene::2376200171170084616::1724070124::0::1::::<><>::uid://qrpeofy1hwb0::::res://Art/Arrow.png
+ArrowProjectileScript.gd::GDScript::-1::1724065693::0::1::::ArrowProjectile<>AnimatedProjectile<>::
+::res://Projectile/Variants/Fireball/::1735117330
+FireballScene.tscn::PackedScene::7127917789847206560::1724070124::0::1::::<><>::uid://cslr87sumbs2c::::res://Art/fire.png
+FireballScript.gd::GDScript::-1::1724065693::0::1::::FireProjectile<>AnimatedProjectile<>::
+::res://Projectile/Variants/Snowball/::1735117330
+SnowballScene.tscn::PackedScene::3486713431087894885::1724070124::0::1::::<><>::uid://dgalq1a60diws::::res://Art/snowball.png
+SnowballScript.gd::GDScript::-1::1724065693::0::1::::SnowballProjectile<>AnimatedProjectile<>::
+::res://Sound/::1735117330
+::res://Spell/::1735117330
+AbstractSpell.gd::GDScript::-1::1724026798::0::1::::AbstractSpell<>Resource<>::
+::res://Spell/Variants/::1735117330
+::res://Spell/Variants/Blast/::1735117330
+BlastSpell.gd::GDScript::-1::1724026798::0::1::::BlastSpell<>AbstractSpell<>::
+SwordSpell.gd::GDScript::-1::1724065763::0::1::::SwordSpell<>AbstractSpell<>::
+::res://Spell/Variants/Blast/Variants/::1735117330
+ExplosionSpell.gd::GDScript::-1::1724065762::0::1::::ExplosionSpell<>BlastSpell<>::
+FreezeSpell.gd::GDScript::-1::1724065763::0::1::::FreezeSpell<>BlastSpell<>::
+ReversalSpell.gd::GDScript::-1::1724026798::0::1::::ReversalSpell<>BlastSpell<>::
+VoidSwallow.gd::GDScript::-1::1724026798::0::1::::VoidSwallow<>BlastSpell<>::
+::res://Spell/Variants/Dash/::1735117330
+DashSpell.gd::GDScript::-1::1724026798::0::1::::DashSpell<>AbstractSpell<>::
+::res://Spell/Variants/Projectile Spell/::1735117330
+ProjectileSpell.gd::GDScript::-1::1724026799::0::1::::ProjectileSpell<>AbstractSpell<>::
+::res://Spell/Variants/Projectile Spell/Variants/::1735117330
+ArrowSpell.gd::GDScript::-1::1724065764::0::1::::ArrowSpell<>ProjectileSpell<>::
+FireSpell.gd::GDScript::-1::1724026799::0::1::::FireSpell<>ProjectileSpell<>::
+SnowballSpell.gd::GDScript::-1::1724026799::0::1::::SnowballSpell<>ProjectileSpell<>::
+::res://UI/::1739476558
+Menu.gd::GDScript::-1::1724498108::0::1::::<>Control<>::
+SpellSelect.gd::GDScript::-1::1739476558::0::1::::<>Node2D<>::
+::res://Visual Effects/::1735117330
+explosion_particle.tscn::PackedScene::5817693941551128262::1724070125::0::1::::<><>::uid://csjuyrpuhr8ht::::res://Art/Objects/explosion.png
+ice_blast.tscn::PackedScene::4544336411080037709::1724070121::0::1::::<><>::uid://cqcfqqsd0nk18::::res://Art/Objects/ice_blast.png
+LightPocket.tscn::PackedScene::4863235709643196750::1724070125::0::1::::<><>::uid://m1qjgnpg6qde::::res://Art/Light Map.png
+Outline Material.tres::ShaderMaterial::1620951304625965590::1724063628::0::1::::<><>::res://Visual Effects/Outline Shader.gdshader
+Outline Shader.gdshader::Shader::-1::1724070203::0::1::::<><>::
+ShadowDeath.gd::GDScript::-1::1724065892::0::1::::ShadowDeath<>Node2D<>::
+shadow_death.tscn::PackedScene::7994540781929418144::1724070121::0::1::::<><>::uid://c2bgs7qddbdy4::::res://Art/shadow death.png
+::res://World/::1739477032
+animation.tscn::PackedScene::598806854953832164::1724111115::0::1::::<><>::res://Art/Tutorial/anim.gd<>uid://pa5g70r1dytq::::res://Art/Tutorial/Image.003.png<>uid://c0657dbdyashb::::res://Art/Tutorial/mouse click.png<>uid://bnsg1hc444r85::::res://Art/Tutorial/Image.004.png<>uid://hj0ao0myhiv2::::res://Art/Tutorial/Image.005.png<>uid://vvkjbfxmi5cd::::res://Art/Tutorial/Image.006.png<>uid://oimcjjnn8os1::::res://Art/Tutorial/Image.007.png<>uid://bna76y0oo4b76::::res://Art/Tutorial/Image.009.png<>uid://cvnsdnyw76jhl::::res://Art/Tutorial/Image.008.png<>uid://cwjw58omm2fj7::::res://Art/Tutorial/Image.010.png<>uid://jvyot2uxxi10::::res://Art/Tutorial/Image.011.png<>uid://xutlm4d65q5t::::res://Art/Tutorial/Image.012.png<>uid://y0qjs3ockga::::res://Art/Tutorial/Image.013.png<>uid://t34hysh8qr4o::::res://Art/Tutorial/Image.014.png<>uid://c71y70w1r3top::::res://Art/Tutorial/Image.016.png
+Camera.gd::GDScript::-1::1724026800::0::1::::<>Camera2D<>::
+default_bus_layout.tres::AudioBusLayout::3366709914809209059::1739475033::0::1::::<><>::
+EnemyGroup.gd::GDScript::-1::1724065892::0::1::::<>Node<>::
+Map.tscn::PackedScene::2370811533287259537::1724070120::0::1::::<><>::res://World/ProceduralMap.gd
+Page.tscn::PackedScene::5620672702432266927::1724070125::0::1::::<><>::res://World/PageScript.gd<>uid://cum4vs7ke5ac3::::res://Art/Page.png<>uid://b3kyoey5qyvnf::::res://Art/shadow fire.png<>uid://m1qjgnpg6qde::::res://Art/Light Map.png
+PageScript.gd::GDScript::-1::1724026800::0::1::::Page<>Area2D<>::
+ProceduralMap.gd::GDScript::-1::1724026800::0::1::::<>Node2D<>::
+Spawnpoints.gd::GDScript::-1::1724026800::0::1::::<>Node<>::
+Sword.gd::GDScript::-1::1724026800::0::1::::<>Node2D<>::
+sword.tscn::PackedScene::7146783629406219245::1724070125::0::1::::<><>::res://World/Sword.gd<>uid://drq0rvw1l52u8::::res://Art/Objects/sword.png
+World.tscn::PackedScene::5538475792416091594::1739477032::0::1::::<><>::uid://ccl0didm5cskd::::res://Entity/Player/PlayerScene.tscn<>uid://dptdhgyk4vpuf::::res://Art/icon.svg<>uid://81o6ja57wlhh::::res://World/Map.tscn<>res://UI/Menu.gd<>uid://cmcxwm5vcweff::::res://World/Page.tscn<>res://UI/SpellSelect.gd<>res://World/EnemyGroup.gd<>uid://bf6seplknp24o::::res://Art/Font/PixelifySans-VariableFont_wght.ttf<>uid://5553mowu1vv6::::res://Art/Tutorial/arrow_symbol.png<>uid://cj63t2bygbnal::::res://Art/Font/PixelifySans-Bold.ttf<>res://World/Spawnpoints.gd<>uid://drilhrdgicuya::::res://Art/Pause.png<>res://Spell/Variants/Projectile Spell/Variants/SnowballSpell.gd<>res://Spell/Variants/Blast/SwordSpell.gd<>uid://b03j8x4yh73uo::::res://Entity/Enemy/Scenes/SpiderScene.tscn<>res://Spell/Variants/Projectile Spell/Variants/ArrowSpell.gd<>res://Spell/Variants/Projectile Spell/Variants/FireSpell.gd<>res://Spell/Variants/Blast/Variants/ReversalSpell.gd<>res://Spell/Variants/Blast/Variants/FreezeSpell.gd<>res://Spell/Variants/Blast/Variants/VoidSwallow.gd<>res://Spell/Variants/Blast/Variants/ExplosionSpell.gd

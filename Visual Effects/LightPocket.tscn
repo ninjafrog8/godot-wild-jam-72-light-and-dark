@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://cbj11tsn3tkmw"]
+
+[ext_resource type="Texture2D" uid="uid://m1qjgnpg6qde" path="res://Art/Light Map.png" id="1_xh6fj"]
+
+[node name="Light" type="PointLight2D"]
+energy = 0.3
+shadow_enabled = true
+texture = ExtResource("1_xh6fj")
+texture_scale = 0.5

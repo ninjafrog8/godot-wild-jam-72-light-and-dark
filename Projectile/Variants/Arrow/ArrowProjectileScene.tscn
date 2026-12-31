@@ -1,0 +1,89 @@
+[gd_scene load_steps=8 format=3 uid="uid://84bw1eabygiq"]
+
+[ext_resource type="Texture2D" uid="uid://qrpeofy1hwb0" path="res://Art/Arrow.png" id="1_vstt8"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_j0nlv"]
+radius = 4.0
+height = 20.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_d51bp"]
+radius = 4.5
+height = 21.0
+
+[sub_resource type="Animation" id="Animation_wh3yk"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_iepcm"]
+resource_name = "death"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [2, 3]
+}
+
+[sub_resource type="Animation" id="Animation_swe7a"]
+resource_name = "firing"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ak0ve"]
+_data = {
+"RESET": SubResource("Animation_wh3yk"),
+"death": SubResource("Animation_iepcm"),
+"firing": SubResource("Animation_swe7a")
+}
+
+[node name="ArrowProjectile" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 3
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_j0nlv")
+
+[node name="Area" type="Area2D" parent="."]
+
+[node name="Collision2" type="CollisionShape2D" parent="Area"]
+shape = SubResource("CapsuleShape2D_d51bp")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+position = Vector2(-0.5, 0)
+rotation = -1.5708
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("1_vstt8")
+hframes = 4
+
+[node name="Animations" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_ak0ve")
+}

@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://cg0a3w350jvsy"]
+
+[ext_resource type="Script" path="res://IK/Limbs/Bone/BoneObject.gd" id="1_0gyfv"]
+
+[node name="BoneNode" type="RigidBody2D"]
+freeze = true
+script = ExtResource("1_0gyfv")
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+
+[node name="Pin" type="PinJoint2D" parent="."]
+
+[node name="End" type="Node2D" parent="."]

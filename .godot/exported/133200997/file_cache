@@ -1,0 +1,27 @@
+res://Art/Font/font.tres::921065f8e67ad0bf18039c2f9d03db5d::1724063628::res://.godot/exported/133200997/export-9390f208cc3cd93691cd3471358f101b-font.res
+res://Art/Tutorial/help.tscn::fc8d0abe6584c6f20ab791689c8bb314::1724111114::res://.godot/exported/133200997/export-d5d6ee47e568bf88db9027fbfe512390-help.scn
+res://Entity/Enemy/Scenes/EnemyScene.tscn::754cfdb6dbc8681eb6af7044e403414f::1724070122::res://.godot/exported/133200997/export-64e3544a098a44008ddc5741f13394bc-EnemyScene.scn
+res://Entity/Enemy/Scenes/IKBody.tscn::53b2cd85580877963aa5ddb2c662d3ff::1724026792::res://.godot/exported/133200997/export-45018a37719ccd665e137e6f50c3f26b-IKBody.scn
+res://Entity/Enemy/Scenes/ParasiteScene.tscn::e2e245b93bbfa15ae106b6cdd051eeea::1724070123::res://.godot/exported/133200997/export-0988d2f9335afebaa46de69cfa9eeecb-ParasiteScene.scn
+res://Entity/Enemy/Scenes/SpiderScene.tscn::31cea2842ef484c7b73a6180f5649ae5::1724070123::res://.godot/exported/133200997/export-ee9617030d6b6a1c9d1a84f4c50445ea-SpiderScene.scn
+res://Entity/Enemy/Scenes/WalkerScene.tscn::550897a3c7d866cdfc3fc33cda8b867e::1724070121::res://.godot/exported/133200997/export-d4f45ca1d28bc95255d322bff1045a69-WalkerScene.scn
+res://Entity/Player/PlayerScene.tscn::e683c9dc7457b96240959aeac86a417b::1724070122::res://.godot/exported/133200997/export-09ee2a1cfa6b122f9215efba85cefb75-PlayerScene.scn
+res://IK/Limbs/Bone/BoneNode.tscn::6ea005428874ea70429f79d632bb81df::1724070123::res://.godot/exported/133200997/export-e31fb9a652d6c2dd3e7984ca7c0c362f-BoneNode.scn
+res://IK/Limbs/Limb/IK Limb/Tentacle IK Limb/TentacleIKNode.tscn::b0c0366e912b72cc5233d5d29248b624::1724026796::res://.godot/exported/133200997/export-8a60711c552d0057727f01eac051f3c3-TentacleIKNode.scn
+res://IK/Limbs/Limb/IK Limb/AbstractIKNode.tscn::6114df4a9cb7068303356da2f8ee3cfd::1724070123::res://.godot/exported/133200997/export-30102b12b04a1f35906c69f7f2c8ec8b-AbstractIKNode.scn
+res://IK/Limbs/Limb/LimbNode.tscn::d5761b72514e746fd46cb45559a389af::1724070123::res://.godot/exported/133200997/export-626b95113e8910f2095983e9c10d1e75-LimbNode.scn
+res://IK/Limb_Testing.tscn::750936b856ddee6f91227c736ce6fffc::1724070124::res://.godot/exported/133200997/export-39e1a29fde51ea6f4f4cf2fb90732afe-Limb_Testing.scn
+res://Projectile/Variants/Arrow/ArrowProjectileScene.tscn::9834336f7d07f1c7276d07a8eddeb241::1724070124::res://.godot/exported/133200997/export-fea34e54c30f125083a42bf3d3a6d8c3-ArrowProjectileScene.scn
+res://Projectile/Variants/Fireball/FireballScene.tscn::c0d462746d233414c7893d4823c13167::1724070124::res://.godot/exported/133200997/export-decc686b88e9ae179d2735b94c76ea2f-FireballScene.scn
+res://Projectile/Variants/Snowball/SnowballScene.tscn::626003013fd2ad2055eebdcf38989df8::1724070124::res://.godot/exported/133200997/export-a7d5a1a39be61f5e973e0355c1c773c6-SnowballScene.scn
+res://Visual Effects/explosion_particle.tscn::11e06fa9645deef7d8a9c15d181e4a85::1724070125::res://.godot/exported/133200997/export-4ce3ab72999f9fc437af77cae62ad6e2-explosion_particle.scn
+res://Visual Effects/ice_blast.tscn::cd89b2f9e17811fce3c062ce767f06c1::1724070121::res://.godot/exported/133200997/export-99f9c9a7960eedd20c08cace322a57d0-ice_blast.scn
+res://Visual Effects/LightPocket.tscn::1e5d86c53265f54d782cae8efcba6bd7::1724070125::res://.godot/exported/133200997/export-fa81436949c55e50e9de96093a6745eb-LightPocket.scn
+res://Visual Effects/Outline Material.tres::0d05e9f484c1806107cacdf5b7bcfbc8::1724063628::res://.godot/exported/133200997/export-ef68c8782177d0138c0bae4a83ab5b45-Outline Material.res
+res://Visual Effects/shadow_death.tscn::c65f0cf03c78ce656b2bf27c5d9d629a::1724070121::res://.godot/exported/133200997/export-2f5e67b812850460d74c40008fff73b5-shadow_death.scn
+res://World/animation.tscn::ba7b9c098ad2d6b260859c499e9467fc::1724111115::res://.godot/exported/133200997/export-e3b4a1e527b73c343dd8f654c6971cc5-animation.scn
+res://World/default_bus_layout.tres::2feae616c47bb9ea8413c66e651fcbcd::1724112674::res://.godot/exported/133200997/export-b315eb5920b6b903547309eca4d63aa2-default_bus_layout.res
+res://World/Map.tscn::bff3b86a926fb2a2db2b04c9ddfd4634::1724070120::res://.godot/exported/133200997/export-55fbac7aa1660ca8dcf491b02ce83cb2-Map.scn
+res://World/Page.tscn::a0ffa4943a61020b1599e9ba78a323d1::1724070125::res://.godot/exported/133200997/export-0c2d5cdbcd74fae9c521c9faa1034a10-Page.scn
+res://World/sword.tscn::bbdb7b74ba07e23c5cdfbf4438d05071::1724070125::res://.godot/exported/133200997/export-ed65cbd55aeb5e4e545e1ac0102f5596-sword.scn
+res://World/World.tscn::750698783c44882832e5bc66192d5d5a::1724112645::res://.godot/exported/133200997/export-de71c21559ba3535c3f0645ed0c93644-World.scn

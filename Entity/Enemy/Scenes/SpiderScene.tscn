@@ -1,0 +1,147 @@
+[gd_scene load_steps=11 format=3 uid="uid://b03j8x4yh73uo"]
+
+[ext_resource type="Script" path="res://Entity/Enemy/Variants/AnimatedEnemy.gd" id="1_qfbj7"]
+[ext_resource type="Material" uid="uid://xdg3i3bmh4te" path="res://Visual Effects/Outline Material.tres" id="2_8ct22"]
+[ext_resource type="Texture2D" uid="uid://dum5gx0us13hb" path="res://Art/Parasite/Spider.png" id="3_vcwse"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_nod3l"]
+friction = 0.0
+bounce = 0.5
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_720sw"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3k1dj"]
+radius = 12.5
+
+[sub_resource type="Animation" id="Animation_4r0xr"]
+resource_name = "Legs"
+length = 0.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Legs:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [Vector2i(1, 2), Vector2i(2, 2), Vector2i(3, 2), Vector2i(3, 2)]
+}
+
+[sub_resource type="Animation" id="Animation_v7mfi"]
+resource_name = "Mandible"
+length = 0.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Mandible:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [Vector2i(0, 1), Vector2i(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_u5enl"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Mandible:frame_coords")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2i(0, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Legs:frame_coords")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2i(1, 2)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_baum1"]
+_data = {
+"Legs": SubResource("Animation_4r0xr"),
+"Mandible": SubResource("Animation_v7mfi"),
+"RESET": SubResource("Animation_u5enl")
+}
+
+[node name="Spider" type="RigidBody2D"]
+position = Vector2(84, 43)
+mass = 0.1
+physics_material_override = SubResource("PhysicsMaterial_nod3l")
+gravity_scale = 0.0
+script = ExtResource("1_qfbj7")
+ATTACK_COOLDOWN = 50.0
+DAMPING = 5.0
+SPEED = 75.0
+power = 20.0
+
+[node name="Navigation" type="NavigationAgent2D" parent="."]
+path_postprocessing = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -1)
+shape = SubResource("CircleShape2D_720sw")
+
+[node name="Area" type="Area2D" parent="."]
+
+[node name="Collision" type="CollisionShape2D" parent="Area"]
+position = Vector2(0, -1)
+shape = SubResource("CircleShape2D_3k1dj")
+
+[node name="Sprite" type="Node2D" parent="."]
+material = ExtResource("2_8ct22")
+scale = Vector2(1.4, 1.4)
+
+[node name="Body" type="Sprite2D" parent="Sprite"]
+use_parent_material = true
+texture = ExtResource("3_vcwse")
+hframes = 4
+vframes = 4
+
+[node name="Eye" type="Sprite2D" parent="Sprite"]
+use_parent_material = true
+texture = ExtResource("3_vcwse")
+hframes = 4
+vframes = 4
+frame = 12
+
+[node name="Mandible" type="Sprite2D" parent="Sprite"]
+use_parent_material = true
+texture = ExtResource("3_vcwse")
+hframes = 4
+vframes = 4
+frame = 4
+
+[node name="Legs" type="Sprite2D" parent="Sprite"]
+use_parent_material = true
+texture = ExtResource("3_vcwse")
+hframes = 4
+vframes = 4
+frame = 9
+
+[node name="Animations" type="AnimationPlayer" parent="Sprite"]
+libraries = {
+"": SubResource("AnimationLibrary_baum1")
+}
+
+[node name="Animations2" type="AnimationPlayer" parent="Sprite"]
+libraries = {
+"": SubResource("AnimationLibrary_baum1")
+}

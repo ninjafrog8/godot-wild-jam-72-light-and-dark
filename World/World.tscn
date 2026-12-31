@@ -1,0 +1,584 @@
+[gd_scene load_steps=35 format=3 uid="uid://ck545frl6tid3"]
+
+[ext_resource type="PackedScene" uid="uid://ccl0didm5cskd" path="res://Entity/Player/PlayerScene.tscn" id="1_ijb86"]
+[ext_resource type="Texture2D" uid="uid://dptdhgyk4vpuf" path="res://Art/icon.svg" id="3_0s1b0"]
+[ext_resource type="PackedScene" uid="uid://81o6ja57wlhh" path="res://World/Map.tscn" id="4_ko3qk"]
+[ext_resource type="Script" path="res://UI/Menu.gd" id="6_g5w6q"]
+[ext_resource type="PackedScene" uid="uid://cmcxwm5vcweff" path="res://World/Page.tscn" id="6_k12fs"]
+[ext_resource type="Script" path="res://UI/SpellSelect.gd" id="7_klwgj"]
+[ext_resource type="Script" path="res://World/EnemyGroup.gd" id="7_tu7ec"]
+[ext_resource type="FontFile" uid="uid://bf6seplknp24o" path="res://Art/Font/PixelifySans-VariableFont_wght.ttf" id="8_m5xta"]
+[ext_resource type="Texture2D" uid="uid://5553mowu1vv6" path="res://Art/Tutorial/arrow_symbol.png" id="8_p4d7y"]
+[ext_resource type="FontFile" uid="uid://cj63t2bygbnal" path="res://Art/Font/PixelifySans-Bold.ttf" id="8_vovd6"]
+[ext_resource type="Script" path="res://World/Spawnpoints.gd" id="9_2pl7l"]
+[ext_resource type="Texture2D" uid="uid://drilhrdgicuya" path="res://Art/Pause.png" id="9_do63g"]
+[ext_resource type="Script" path="res://Spell/Variants/Projectile Spell/Variants/SnowballSpell.gd" id="9_gxw1g"]
+[ext_resource type="Script" path="res://Spell/Variants/Blast/SwordSpell.gd" id="10_uk3us"]
+[ext_resource type="PackedScene" uid="uid://b03j8x4yh73uo" path="res://Entity/Enemy/Scenes/SpiderScene.tscn" id="11_h4s1o"]
+[ext_resource type="Script" path="res://Spell/Variants/Projectile Spell/Variants/ArrowSpell.gd" id="12_eb4sb"]
+[ext_resource type="Script" path="res://Spell/Variants/Projectile Spell/Variants/FireSpell.gd" id="13_g4jgv"]
+[ext_resource type="Script" path="res://Spell/Variants/Blast/Variants/ReversalSpell.gd" id="16_4mnps"]
+[ext_resource type="Script" path="res://Spell/Variants/Blast/Variants/FreezeSpell.gd" id="17_t4s57"]
+[ext_resource type="Script" path="res://Spell/Variants/Blast/Variants/VoidSwallow.gd" id="18_5my1n"]
+[ext_resource type="Script" path="res://Spell/Variants/Blast/Variants/ExplosionSpell.gd" id="19_vumhl"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_t3xnn"]
+light_mode = 1
+
+[sub_resource type="LabelSettings" id="LabelSettings_ekxwi"]
+line_spacing = 5.0
+font = ExtResource("8_vovd6")
+font_size = 10
+shadow_size = 0
+
+[sub_resource type="LabelSettings" id="LabelSettings_33hr7"]
+line_spacing = 5.0
+font = ExtResource("8_vovd6")
+font_size = 22
+shadow_size = 0
+
+[sub_resource type="LabelSettings" id="LabelSettings_g3dim"]
+line_spacing = 5.0
+font = ExtResource("8_vovd6")
+font_size = 20
+shadow_size = 0
+
+[sub_resource type="LabelSettings" id="LabelSettings_x2bwb"]
+line_spacing = 5.0
+font = ExtResource("8_vovd6")
+font_size = 20
+shadow_size = 0
+
+[sub_resource type="Resource" id="Resource_ukvpe"]
+script = ExtResource("12_eb4sb")
+
+[sub_resource type="Resource" id="Resource_e3r3s"]
+script = ExtResource("13_g4jgv")
+
+[sub_resource type="Resource" id="Resource_bed0w"]
+script = ExtResource("9_gxw1g")
+
+[sub_resource type="Resource" id="Resource_5s1vs"]
+script = ExtResource("10_uk3us")
+
+[sub_resource type="Resource" id="Resource_b2mhu"]
+script = ExtResource("16_4mnps")
+
+[sub_resource type="Resource" id="Resource_qaf60"]
+script = ExtResource("17_t4s57")
+
+[sub_resource type="Resource" id="Resource_hieyp"]
+script = ExtResource("18_5my1n")
+
+[sub_resource type="Resource" id="Resource_1ibjx"]
+script = ExtResource("19_vumhl")
+
+[node name="World" type="Node2D"]
+position = Vector2(7, -16)
+
+[node name="Player" parent="." instance=ExtResource("1_ijb86")]
+z_index = 1
+position = Vector2(-1054, -577)
+DAMPING = 10.0
+SPEED = 200.0
+
+[node name="SpellSelect" type="Node2D" parent="Player"]
+process_mode = 3
+script = ExtResource("7_klwgj")
+
+[node name="Map" parent="." instance=ExtResource("4_ko3qk")]
+z_index = -10
+
+[node name="Background" type="Sprite2D" parent="Map"]
+visible = false
+z_index = -10
+texture_filter = 2
+scale = Vector2(45, 45)
+texture = ExtResource("3_0s1b0")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Menu" type="Control" parent="UI"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("6_g5w6q")
+spell_wheel_path = NodePath("../../Player/SpellSelect")
+
+[node name="Control" type="CenterContainer" parent="UI/Menu"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="UI/Menu/Control"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+texture = ExtResource("9_do63g")
+
+[node name="Sound" type="Control" parent="UI/Menu"]
+texture_filter = 1
+material = SubResource("CanvasItemMaterial_t3xnn")
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 1
+anchors_preset = 0
+offset_right = 120.0
+offset_bottom = 120.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Control" type="Control" parent="UI/Menu/Sound"]
+texture_filter = 1
+use_parent_material = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UI/Menu/Sound/Control"]
+texture_filter = 1
+use_parent_material = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/Menu/Sound/Control/HBoxContainer"]
+texture_filter = 1
+use_parent_material = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Music" type="VSlider" parent="UI/Menu/Sound/Control/HBoxContainer/VBoxContainer"]
+texture_filter = 1
+use_parent_material = true
+layout_mode = 2
+size_flags_horizontal = 1
+size_flags_vertical = 3
+value = 50.0
+
+[node name="Label" type="Label" parent="UI/Menu/Sound/Control/HBoxContainer/VBoxContainer"]
+modulate = Color(0, 0, 0, 1)
+texture_filter = 1
+use_parent_material = true
+layout_mode = 2
+text = " Music
+"
+label_settings = SubResource("LabelSettings_ekxwi")
+horizontal_alignment = 1
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="UI/Menu/Sound/Control/HBoxContainer"]
+texture_filter = 1
+use_parent_material = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Game" type="VSlider" parent="UI/Menu/Sound/Control/HBoxContainer/VBoxContainer2"]
+texture_filter = 1
+use_parent_material = true
+layout_mode = 2
+size_flags_horizontal = 1
+size_flags_vertical = 3
+value = 50.0
+
+[node name="Label" type="Label" parent="UI/Menu/Sound/Control/HBoxContainer/VBoxContainer2"]
+modulate = Color(0, 0, 0, 1)
+texture_filter = 1
+use_parent_material = true
+layout_mode = 2
+text = " Game"
+label_settings = SubResource("LabelSettings_ekxwi")
+horizontal_alignment = 1
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="UI/Menu/Sound/Control/HBoxContainer"]
+texture_filter = 1
+use_parent_material = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Master" type="VSlider" parent="UI/Menu/Sound/Control/HBoxContainer/VBoxContainer3"]
+texture_filter = 1
+use_parent_material = true
+layout_mode = 2
+size_flags_horizontal = 1
+size_flags_vertical = 3
+value = 50.0
+
+[node name="Label" type="Label" parent="UI/Menu/Sound/Control/HBoxContainer/VBoxContainer3"]
+modulate = Color(0, 0, 0, 1)
+texture_filter = 1
+use_parent_material = true
+layout_mode = 2
+text = " Master"
+label_settings = SubResource("LabelSettings_ekxwi")
+horizontal_alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="UI/Menu/Sound/Control"]
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.27451, 0.364706, 0.435294, 1)
+
+[node name="Button" type="Button" parent="UI/Menu"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -201.0
+offset_top = 12.0
+offset_right = -100.0
+offset_bottom = 40.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("8_m5xta")
+text = "Movement"
+icon = ExtResource("8_p4d7y")
+
+[node name="Pause2" type="Sprite2D" parent="UI"]
+position = Vector2(611, 26)
+scale = Vector2(2, 2)
+texture = ExtResource("9_do63g")
+
+[node name="Label2" type="Label" parent="UI"]
+texture_filter = 1
+use_parent_material = true
+offset_left = 543.0
+offset_top = 12.0
+offset_right = 589.0
+offset_bottom = 40.0
+text = " ESC"
+label_settings = SubResource("LabelSettings_33hr7")
+horizontal_alignment = 1
+
+[node name="Pause" type="Node2D" parent="UI"]
+
+[node name="Label" type="Label" parent="UI/Pause"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 30.0
+offset_right = 161.0
+offset_bottom = 55.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Spells found: 1/8"
+label_settings = SubResource("LabelSettings_g3dim")
+horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="UI/Pause"]
+offset_right = 144.0
+offset_bottom = 25.0
+text = "Time Survived: "
+label_settings = SubResource("LabelSettings_x2bwb")
+
+[node name="EnemyGroup" type="Node" parent="."]
+script = ExtResource("7_tu7ec")
+player_path = NodePath("../Player")
+
+[node name="TutorialSpider" parent="EnemyGroup" instance=ExtResource("11_h4s1o")]
+position = Vector2(-1240, -717)
+SPEED = 10.0
+power = 10.0
+
+[node name="Spawners" type="Node" parent="EnemyGroup"]
+script = ExtResource("9_2pl7l")
+
+[node name="Spawnpoint" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1390, -835)
+
+[node name="Spawnpoint2" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-828, -792)
+
+[node name="Spawnpoint3" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-904, -466)
+
+[node name="Spawnpoint4" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1108, -261)
+
+[node name="Spawnpoint5" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-858, -253)
+
+[node name="Spawnpoint6" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1339, -312)
+
+[node name="Spawnpoint7" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-960, -772)
+
+[node name="Spawnpoint8" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-623, -557)
+
+[node name="Spawnpoint9" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-366, -726)
+
+[node name="Spawnpoint10" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-172, -588)
+
+[node name="Spawnpoint11" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(245, -694)
+
+[node name="Spawnpoint12" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(735, -811)
+
+[node name="Spawnpoint13" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(568, -505)
+
+[node name="Spawnpoint14" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(331, -226)
+
+[node name="Spawnpoint15" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-294, -336)
+
+[node name="Spawnpoint16" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-626, -153)
+
+[node name="Spawnpoint17" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-786, -28)
+
+[node name="Spawnpoint18" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1418, 81)
+
+[node name="Spawnpoint19" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1225, 238)
+
+[node name="Spawnpoint20" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1372, 648)
+
+[node name="Spawnpoint21" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-790, 533)
+
+[node name="Spawnpoint22" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-670, 878)
+
+[node name="Spawnpoint23" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-281, 470)
+
+[node name="Spawnpoint24" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-162, 167)
+
+[node name="Spawnpoint25" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(116, 399)
+
+[node name="Spawnpoint26" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(452, 203)
+
+[node name="Spawnpoint27" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(874, -104)
+
+[node name="Spawnpoint29" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(947, -804)
+
+[node name="Spawnpoint30" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(603, -842)
+
+[node name="Spawnpoint31" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-132, -924)
+
+[node name="Spawnpoint32" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(447, -966)
+
+[node name="Spawnpoint33" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(1125, -317)
+
+[node name="Spawnpoint69" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(1152, -654)
+
+[node name="Spawnpoint70" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(737, -574)
+
+[node name="Spawnpoint34" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(995, 640)
+
+[node name="Spawnpoint35" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(867, 1068)
+
+[node name="Spawnpoint36" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(713, 1262)
+
+[node name="Spawnpoint37" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(182, 1353)
+
+[node name="Spawnpoint38" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(277, 1077)
+
+[node name="Spawnpoint39" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(273, 531)
+
+[node name="Spawnpoint40" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-106, 742)
+
+[node name="Spawnpoint71" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-101, 1065)
+
+[node name="Spawnpoint72" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(124, 840)
+
+[node name="Spawnpoint73" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(74, 573)
+
+[node name="Spawnpoint74" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(202, -475)
+
+[node name="Spawnpoint75" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1067, 74)
+
+[node name="Spawnpoint76" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-650, 1549)
+
+[node name="Spawnpoint77" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-254, 1296)
+
+[node name="Spawnpoint78" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-468, 879)
+
+[node name="Spawnpoint79" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-240, 1467)
+
+[node name="Spawnpoint80" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(480, 1307)
+
+[node name="Spawnpoint81" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(519, 879)
+
+[node name="Spawnpoint82" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(658, 444)
+
+[node name="Spawnpoint41" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-555, 1101)
+
+[node name="Spawnpoint42" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-985, 1497)
+
+[node name="Spawnpoint43" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1227, 1360)
+
+[node name="Spawnpoint44" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1748, 1330)
+
+[node name="Spawnpoint45" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1789, 1015)
+
+[node name="Spawnpoint46" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-2196, 897)
+
+[node name="Spawnpoint47" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-2105, 724)
+
+[node name="Spawnpoint57" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-2002, 1069)
+
+[node name="Spawnpoint58" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-2149, 458)
+
+[node name="Spawnpoint59" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1970, 369)
+
+[node name="Spawnpoint60" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1918, 809)
+
+[node name="Spawnpoint48" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1703, 697)
+
+[node name="Spawnpoint61" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1497, 1180)
+
+[node name="Spawnpoint62" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1997, 1269)
+
+[node name="Spawnpoint63" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1627, 1566)
+
+[node name="Spawnpoint64" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-771, 1345)
+
+[node name="Spawnpoint65" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1038, 1075)
+
+[node name="Spawnpoint66" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-827, 1077)
+
+[node name="Spawnpoint49" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1739, -12)
+
+[node name="Spawnpoint50" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-968, 320)
+
+[node name="Spawnpoint67" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-1100, 425)
+
+[node name="Spawnpoint51" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-627, 197)
+
+[node name="Spawnpoint52" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(-368, -94)
+
+[node name="Spawnpoint53" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(193, 248)
+
+[node name="Spawnpoint54" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(511, 356)
+
+[node name="Spawnpoint55" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(849, 117)
+
+[node name="Spawnpoint56" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(1045, 130)
+
+[node name="Spawnpoint28" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(663, -215)
+
+[node name="Spawnpoint68" type="Node2D" parent="EnemyGroup/Spawners"]
+position = Vector2(665, -105)
+
+[node name="Tutorial" type="Node" parent="."]
+
+[node name="Spells" type="Node" parent="."]
+
+[node name="Arrow" parent="Spells" instance=ExtResource("6_k12fs")]
+position = Vector2(-1234, -548)
+spell = SubResource("Resource_ukvpe")
+
+[node name="Fire" parent="Spells" instance=ExtResource("6_k12fs")]
+position = Vector2(-1577, 68)
+spell = SubResource("Resource_e3r3s")
+
+[node name="Snowball" parent="Spells" instance=ExtResource("6_k12fs")]
+position = Vector2(-326, -517)
+spell = SubResource("Resource_bed0w")
+
+[node name="Sword" parent="Spells" instance=ExtResource("6_k12fs")]
+position = Vector2(493, -306)
+spell = SubResource("Resource_5s1vs")
+
+[node name="Reversal" parent="Spells" instance=ExtResource("6_k12fs")]
+position = Vector2(575, -889)
+spell = SubResource("Resource_b2mhu")
+
+[node name="Freeze" parent="Spells" instance=ExtResource("6_k12fs")]
+position = Vector2(-1279, 1036)
+spell = SubResource("Resource_qaf60")
+
+[node name="Void" parent="Spells" instance=ExtResource("6_k12fs")]
+position = Vector2(-974, 1455)
+spell = SubResource("Resource_hieyp")
+
+[node name="Explosion" parent="Spells" instance=ExtResource("6_k12fs")]
+position = Vector2(613, 896)
+spell = SubResource("Resource_1ibjx")
+
+[node name="IK" type="Node" parent="."]
+
+[connection signal="pressed" from="UI/Menu/Button" to="UI/Menu" method="_on_button_pressed"]

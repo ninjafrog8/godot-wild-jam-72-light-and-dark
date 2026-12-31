@@ -1,0 +1,69 @@
+[gd_scene load_steps=18 format=3 uid="uid://bn2ejwjjgedf1"]
+
+[ext_resource type="PackedScene" uid="uid://cmcxwm5vcweff" path="res://World/Page.tscn" id="1_7fdhk"]
+[ext_resource type="Script" path="res://Spell/Variants/Projectile Spell/Variants/ArrowSpell.gd" id="2_eag0h"]
+[ext_resource type="Script" path="res://Spell/Variants/Projectile Spell/Variants/FireSpell.gd" id="3_3vdu6"]
+[ext_resource type="Script" path="res://Spell/Variants/Projectile Spell/Variants/SnowballSpell.gd" id="4_ry4r1"]
+[ext_resource type="Script" path="res://Spell/Variants/Blast/SwordSpell.gd" id="5_crq1b"]
+[ext_resource type="Script" path="res://Spell/Variants/Blast/Variants/ReversalSpell.gd" id="6_ggfi8"]
+[ext_resource type="Script" path="res://Spell/Variants/Blast/Variants/FreezeSpell.gd" id="7_kv23i"]
+[ext_resource type="Script" path="res://Spell/Variants/Blast/Variants/VoidSwallow.gd" id="8_0rovg"]
+[ext_resource type="Script" path="res://Spell/Variants/Blast/Variants/ExplosionSpell.gd" id="9_uyaks"]
+
+[sub_resource type="Resource" id="Resource_ukvpe"]
+script = ExtResource("2_eag0h")
+
+[sub_resource type="Resource" id="Resource_e3r3s"]
+script = ExtResource("3_3vdu6")
+
+[sub_resource type="Resource" id="Resource_bed0w"]
+script = ExtResource("4_ry4r1")
+
+[sub_resource type="Resource" id="Resource_5s1vs"]
+script = ExtResource("5_crq1b")
+
+[sub_resource type="Resource" id="Resource_b2mhu"]
+script = ExtResource("6_ggfi8")
+
+[sub_resource type="Resource" id="Resource_qaf60"]
+script = ExtResource("7_kv23i")
+
+[sub_resource type="Resource" id="Resource_hieyp"]
+script = ExtResource("8_0rovg")
+
+[sub_resource type="Resource" id="Resource_1ibjx"]
+script = ExtResource("9_uyaks")
+
+[node name="Spells" type="Node"]
+
+[node name="Arrow" parent="." instance=ExtResource("1_7fdhk")]
+position = Vector2(-1234, -548)
+spell = SubResource("Resource_ukvpe")
+
+[node name="Fire" parent="." instance=ExtResource("1_7fdhk")]
+position = Vector2(-1577, 68)
+spell = SubResource("Resource_e3r3s")
+
+[node name="Snowball" parent="." instance=ExtResource("1_7fdhk")]
+position = Vector2(-326, -517)
+spell = SubResource("Resource_bed0w")
+
+[node name="Sword" parent="." instance=ExtResource("1_7fdhk")]
+position = Vector2(493, -306)
+spell = SubResource("Resource_5s1vs")
+
+[node name="Reversal" parent="." instance=ExtResource("1_7fdhk")]
+position = Vector2(575, -889)
+spell = SubResource("Resource_b2mhu")
+
+[node name="Freeze" parent="." instance=ExtResource("1_7fdhk")]
+position = Vector2(-1279, 1036)
+spell = SubResource("Resource_qaf60")
+
+[node name="Void" parent="." instance=ExtResource("1_7fdhk")]
+position = Vector2(-974, 1455)
+spell = SubResource("Resource_hieyp")
+
+[node name="Explosion" parent="." instance=ExtResource("1_7fdhk")]
+position = Vector2(613, 896)
+spell = SubResource("Resource_1ibjx")

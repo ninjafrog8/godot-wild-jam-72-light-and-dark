@@ -1,0 +1,9 @@
+[gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://c00d6phykfcja"]
+
+[ext_resource type="FontFile" uid="uid://vw42l6ua2t6g" path="res://Art/Font/PixelifySans-Bold.ttf" id="1_k40j5"]
+
+[resource]
+line_spacing = 5.0
+font = ExtResource("1_k40j5")
+font_size = 12
+shadow_size = 0

@@ -1,0 +1,718 @@
+[gd_scene load_steps=4 format=3 uid="uid://81o6ja57wlhh"]
+
+[ext_resource type="Script" path="res://World/ProceduralMap.gd" id="1_oo8gj"]
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_rih41"]
+vertices = PackedVector2Array(-187, 1416, 116, 1369, 381, 1328, 913, 1255, -147, 1462, -119, 1403, 1141, -606, 1192, -683, 1036, 346, 1034, 229, 1043, 102, -1191, 1602, -617, 1585, -1574, 1637, 1022, 681, -907, -696, -902, -791, -905, -588, -325, 23, -401, -59, -400, -58, -1474, 1604, 959, -334, 982, -679, 970, -169, 950, -170, -1883, 1030, -1930, 1010, -1924, 992, -1763, 1027, -1760, 1059, 991, 635, -1311, -168, -1321, -248, -1090, 51, -1065, 116, -1144, 40, -1278, -109, -918, -883, -839, -837, -909, -866, -1390, 31, -1452, 184, -1471, 163, -1710, 676, -1397, 902, -1466, 868, -1665, 734, -905, 396, -952, 422, -1072, 194, -644, 478, -658, 463, -685, 398, -555, 545, -464, 651, -761, 254, -765, 234, -1086, 548, -1034, 507, -1190, 690, -1186, 646, 594, -689, 595, -688, 465, -773, 369, -19, 556, 55, 532, 51, 370, 16, -352, 1264, -618, 1530, -479, 1346, -370, 1245, -714, 1550, -1077, -469, -998, -510, -1145, -386, -1171, -418, 579, 432, 620, 399, 762, 436, 753, 454, 741, 461, 652, 462, 17, -575, 23, -513, 13, -542, 828, 909, 749, 930, 718, 911, 750, 850, 873, 852, -929, -402, -704, 47, -796, -55, 910, 721, 865, 719, 824, -658, 938, -629, 884, -627, 876, -42, 844, -74, 200, 17, 40, 118, 10, 123, -22, 79, 34, 39, 185, -40, 742, -347, 771, -591, 770, -261, 739, -298, 704, -589, 728, -611, -1439, -436, -1362, -326, 318, 867, 361, 1132, 307, 1032, 244, 552, -259, 463, -65, 633, -126, 609, -333, 460, -377, 441, -404, 458, -496, 538, -399, -716, -460, -795, -544, -983, -512, -972, -355, -717, -335, -675, 736, -311, -1114, -268, -1082, -268, -1080, -235, -1093, -224, -1067, 515, -1092, 535, -646, 645, -605, 598, -639, 715, -696, 890, 545, 922, 479, 857, 477, 818, 559, 858, 684, 981, -36, 151, 155, 436, 60, 380, -60, 175, 719, 42, 746, 4, 692, 325, 680, 284, -415, 683, 389, -742, 348, -470, 336, -503, 327, -582, 360, -783, -19, -355, 21, -436, 184, 454, 130, 571, 135, 489, 988, 137, 863, 108, 869, 155, 348, 521, 350, 542, 193, -224, 247, 68, 156, -224, -1874, 719, -1971, 854, -1951, 783, -1875, 660, 838, -622, 779, -690, -974, -595, -1294, -547, -1209, -563, -1105, -581, -1356, -489, -1422, -485, -1422, -521, 768, -805, 778, -831, 726, -667, 766, -684, -349, 1214, -127, 1106, -65, 1120, -304, 1225, -1472, 277, -1444, 265, -1571, 489, -1647, 469, -806, -748, -592, -631, -630, -625, -809, -696, 962, 319, 838, 348, 851, 294, 784, -86, 666, -78, 641, 291, 637, 265, 608, 379, -594, -208, -559, -224, -590, -150, -358, -526, -303, -490, -617, -436, -592, -480, 818, 1220, 709, 1220, 676, 1256, 731, -626, -627, 740, -630, 724, 330, -492, -1013, 1145, -1033, 1318, -1093, 1252, -1097, 1173, 774, -96, 734, -105, 1000, -719, 882, -969, 912, -1021, -176, -759, -69, -836, 4, -810, -131, -726, -205, -711, -1486, 253, -1821, 182, -1807, 160, -1204, 1331, -1271, 1317, -115, 1060, -81, 951, -36, 926, -129, 1092, 674, 486, 585, -925, 665, -819, 559, -819, 500, -909, -1471, 1286, -1421, 1279, -1495, 1415, -1497, 1378, 804, 469, -783, 581, -844, 581, -1256, 548, -1243, 549, -1220, 844, -1194, 837, -1272, 1050, -1339, 1071, -1225, 1121, -1214, -829, -1146, -833, -1302, -557, -1350, -553, -1260, 1390, -1230, 1442, -1473, 1196, 535, -775, -1198, 1156, -1223, 1133, 4, -549, -155, -500, -161, -482, -808, -45, -830, -37, -1658, 1231, -1536, 1390, -1707, 1218, -1921, 1146, -1906, 1196, -1962, 1123, -844, -820, -799, -842, -860, -513, -824, -497, 534, -595, 528, -566, 402, -745, 454, -762, 368, 117, 359, 112, 252, -361, 290, -388, 27, -348, -456, -254, 538, -789, -654, 930, -851, 877, -885, 845, -1209, 297, -1200, 357, -1554, 1189, 677, -10, 625, 11, -151, -942, 254, -949, -788, 569, -309, -149, -321, -188, 35, -156, -150, -142, 306, 338, 270, 360, 268, 348, 193, 276, 190, 320, 181, 253, 636, -329, 446, -196, 415, -322, 578, -358, -128, 720, -74, 669, -1046, -756, -928, -788, -165, -508, -218, -456, -1221, -839, -1324, -401, -1289, -406, -1349, -326, -488, 1086, -496, 1033, -1011, 961, -932, 860, -342, 1548, -409, 1530, -612, 1542, -872, 1563, 183, -757, 163, -941, 213, -769, 215, -659, -2019, 583, -1964, 781, -1978, 781, -2087, 475, -2070, 460, -687, -176, -617, -96, 807, 714, 803, 735, -1557, 129, -1660, 89, -1507, -136, -1485, -71, -1061, 983, -974, 1143, -1002, 1140, -470, 986, -489, 1021, -1944, 1097, -865, 275, -844, 278, -772, 487, -742, 494, -1098, 239, -1256, 248, -1216, 342, -487, 1332, -705, 1352, -715, 1402, 550, 379, 595, 381, -636, -497, -33, -82, -141, -103, -147, -127, -229, -77, -208, -44, -297, 7, -270, 63, -855, -826, -471, 328, -519, 317, -947, 21, -873, 160, -905, 172, -967, 65, -989, 27, -1140, -254, 460, 1055, 507, 1101, 355, 1169, 176, 1104, 169, 1086, -694, -524, -648, -492, 335, 841, 273, 606, 286, 520, 583, -136, 505, -118, -166, 754, -98, 815, 547, -378, 601, -470, 532, -456, -257, -311, -325, -349, -264, -322, -523, -314, -715, -551, -814, -490, -949, -478, -985, -522, -1336, -440, -1084, -486, -1289, -434, 526, 172, 487, 168, 56, 416, -55, 433, -79, 476, -293, 291, -305, 259, -467, 317, -172, 169, -173, 226, -284, 112, -451, -169, -1526, 1125, -2305, 582, -2135, 394, -2250, 609, -1271, 756, -1268, 699, -1279, 704, -1543, 1403, -1730, 1399, -1676, 1379, -1723, 1303, -1822, 1298, -89, 804, -1381, -6, -1394, -6, -1474, -73, -1542, -303, -1538, -265, -1551, -267, -2094, 774, -2165, 647, -2127, 630, -2084, 735, -2081, 766, -1708, 1554, -1672, 1535, 312, -580, 172, -750, -93, -909, -271, -978, -90, -923, -1027, 1572, -1061, 1443, -941, 1412, 586, -123, 624, -68, -473, -785, -638, -891, -612, -918, -785, -868, -1447, 573, -1413, 601, 878, -383, 859, -334, 837, -378, 832, -226, 852, -241, 555, 302, 565, 336, 141, 581, 279, 503, -1128, -259, -460, -133, -582, -141, -668, 473, -694, 478, -696, 458, -624, -6, -452, 126, -581, 33, -506, -982, -790, 1423, -892, 1234, -877, 1150, -1160, 1591, -1265, 1404, -1352, 1446, -1390, 1405, -1527, 1603, -1474, 1564, -1718, 1564, -437, 178, -677, 101, -1890, 1515, -1880, 1477, -2223, 979, -2068, 1105, -2059, 1095, -2110, 1044, -1435, -475, -1451, -436, -1066, 741, -1015, 730, -930, 848, -1111, 906, -1199, 801, -835, -24, -773, 10, -1585, 493, -634, 1207, -641, 1175, -508, 996, -793, -882, 589, -935, -652, 236, -600, 234, -970, -24, -1277, -409, -76, 750, -1989, 790, -1763, 531, -1829, 514, 182, 1334, -439, 818, -490, 806, -1429, -842, -1383, -819, -1365, -556, 96, 865, 148, 794, -772, 1126, -815, 1004, -873, 1139, -1322, 1220, -1333, 1207, -1466, 1180, -1638, 1156, -2012, 1061, -2040, 1070, -2031, 1061, -250, -1019, -750, -962, -723, -951, -1097, -778, -1125, -639, -1749, 708, -1740, 698, -1210, 806)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3, 4), PackedInt32Array(5, 1, 0), PackedInt32Array(6, 7, 8, 9, 10), PackedInt32Array(11, 12, 13), PackedInt32Array(8, 7, 14), PackedInt32Array(15, 16, 17), PackedInt32Array(18, 19, 20), PackedInt32Array(21, 11, 13), PackedInt32Array(22, 23, 24, 25), PackedInt32Array(26, 27, 28, 29, 30), PackedInt32Array(31, 8, 14), PackedInt32Array(32, 33, 34, 35, 36, 37), PackedInt32Array(38, 39, 40), PackedInt32Array(41, 37, 42, 43), PackedInt32Array(44, 45, 46, 47), PackedInt32Array(35, 48, 49, 50, 36), PackedInt32Array(51, 52, 53, 54, 55), PackedInt32Array(53, 52, 56, 57), PackedInt32Array(58, 59, 60, 61), PackedInt32Array(62, 63, 64), PackedInt32Array(65, 66, 67, 68), PackedInt32Array(69, 70, 71, 72), PackedInt32Array(73, 71, 70), PackedInt32Array(74, 75, 76, 77), PackedInt32Array(78, 79, 80, 81, 82, 83), PackedInt32Array(84, 85, 86), PackedInt32Array(87, 88, 89, 90, 91), PackedInt32Array(92, 93, 94, 75), PackedInt32Array(95, 3, 91, 96), PackedInt32Array(97, 98, 99), PackedInt32Array(24, 100, 101, 25), PackedInt32Array(102, 103, 104, 105, 106, 107), PackedInt32Array(108, 109, 110, 111), PackedInt32Array(109, 108, 112, 113), PackedInt32Array(33, 32, 114, 115), PackedInt32Array(116, 117, 118, 119), PackedInt32Array(120, 121, 122, 123), PackedInt32Array(124, 120, 123), PackedInt32Array(125, 124, 123, 126), PackedInt32Array(127, 128, 129, 130, 131, 132), PackedInt32Array(108, 111, 133), PackedInt32Array(134, 77, 76, 135, 136, 137), PackedInt32Array(138, 59, 58, 139), PackedInt32Array(140, 141, 142, 143), PackedInt32Array(144, 145, 146, 147, 148), PackedInt32Array(149, 150, 151, 152), PackedInt32Array(153, 154, 155, 156), PackedInt32Array(54, 125, 126), PackedInt32Array(126, 157, 55, 54), PackedInt32Array(158, 159, 160, 161, 162), PackedInt32Array(163, 86, 85, 164), PackedInt32Array(165, 166, 167, 150), PackedInt32Array(10, 9, 168), PackedInt32Array(169, 10, 168, 170), PackedInt32Array(171, 147, 146, 172), PackedInt32Array(173, 174, 102, 107, 175), PackedInt32Array(176, 28, 27, 177, 178, 179), PackedInt32Array(97, 99, 180), PackedInt32Array(97, 180, 181), PackedInt32Array(182, 15, 17), PackedInt32Array(183, 184, 185, 182, 17, 186, 187, 188), PackedInt32Array(189, 190, 97, 181), PackedInt32Array(191, 189, 181, 192), PackedInt32Array(193, 194, 195, 196, 72), PackedInt32Array(197, 198, 199, 200), PackedInt32Array(98, 23, 22), PackedInt32Array(201, 202, 203, 204), PackedInt32Array(205, 9, 8), PackedInt32Array(205, 8, 206, 207), PackedInt32Array(208, 25, 101), PackedInt32Array(208, 101, 209), PackedInt32Array(156, 155, 210, 211), PackedInt32Array(212, 211, 210, 79), PackedInt32Array(213, 214, 215), PackedInt32Array(216, 217, 218, 219), PackedInt32Array(87, 91, 3, 220), PackedInt32Array(148, 89, 88, 221, 222), PackedInt32Array(223, 192, 109, 113), PackedInt32Array(191, 192, 223), PackedInt32Array(132, 217, 216, 127), PackedInt32Array(55, 157, 224, 225), PackedInt32Array(226, 160, 159), PackedInt32Array(227, 228, 229, 230), PackedInt32Array(231, 208, 209, 232), PackedInt32Array(233, 23, 98, 234, 235), PackedInt32Array(121, 167, 166), PackedInt32Array(236, 237, 238, 239, 240), PackedInt32Array(131, 236, 240, 132), PackedInt32Array(241, 43, 42, 198, 197), PackedInt32Array(241, 197, 242, 243), PackedInt32Array(229, 228, 244, 245), PackedInt32Array(246, 247, 248, 195, 194), PackedInt32Array(246, 194, 249), PackedInt32Array(90, 89, 83, 250), PackedInt32Array(251, 252, 253, 254), PackedInt32Array(255, 256, 257, 258), PackedInt32Array(80, 101, 100, 169), PackedInt32Array(80, 169, 170, 207, 206, 259), PackedInt32Array(80, 259, 81), PackedInt32Array(260, 141, 140, 261), PackedInt32Array(262, 138, 139, 263), PackedInt32Array(196, 5, 0, 69, 72), PackedInt32Array(264, 265, 266, 267), PackedInt32Array(268, 267, 266, 230), PackedInt32Array(269, 270, 271, 272), PackedInt32Array(273, 245, 244, 274), PackedInt32Array(245, 273, 256, 275), PackedInt32Array(276, 191, 223, 62, 64), PackedInt32Array(277, 278, 268, 230, 229), PackedInt32Array(84, 86, 279), PackedInt32Array(280, 84, 279, 281), PackedInt32Array(135, 282, 93, 283, 136), PackedInt32Array(284, 258, 257, 285, 286), PackedInt32Array(287, 284, 286), PackedInt32Array(287, 286, 288), PackedInt32Array(287, 288, 289), PackedInt32Array(290, 291, 201, 292), PackedInt32Array(292, 201, 204, 293), PackedInt32Array(294, 113, 112, 295), PackedInt32Array(294, 295, 296, 297), PackedInt32Array(65, 68, 298, 299, 300, 301), PackedInt32Array(302, 301, 300, 303), PackedInt32Array(252, 190, 189, 304), PackedInt32Array(253, 252, 304, 162), PackedInt32Array(143, 142, 225, 224, 305), PackedInt32Array(143, 305, 306, 307), PackedInt32Array(308, 59, 138, 309), PackedInt32Array(275, 256, 255, 310), PackedInt32Array(311, 154, 153, 312), PackedInt32Array(233, 7, 6, 23), PackedInt32Array(313, 235, 234, 314), PackedInt32Array(315, 260, 261), PackedInt32Array(316, 317, 318, 319), PackedInt32Array(320, 321, 322), PackedInt32Array(323, 320, 322, 324), PackedInt32Array(325, 323, 324, 104, 103), PackedInt32Array(326, 327, 328, 329), PackedInt32Array(330, 122, 121, 331), PackedInt32Array(16, 15, 332, 333), PackedInt32Array(240, 239, 334, 335), PackedInt32Array(336, 38, 40, 270, 269), PackedInt32Array(337, 338, 33, 339), PackedInt32Array(193, 72, 340, 341), PackedInt32Array(307, 306, 342, 343), PackedInt32Array(299, 298, 323, 325), PackedInt32Array(0, 4, 344, 345), PackedInt32Array(73, 346, 345, 344, 12, 11, 347), PackedInt32Array(348, 349, 350, 351), PackedInt32Array(314, 350, 349), PackedInt32Array(352, 353, 354, 355, 356), PackedInt32Array(357, 213, 215, 358), PackedInt32Array(359, 31, 14, 95, 96), PackedInt32Array(359, 96, 360), PackedInt32Array(359, 360, 82, 81), PackedInt32Array(162, 304, 276, 64), PackedInt32Array(162, 64, 297, 296, 158), PackedInt32Array(361, 362, 363, 364), PackedInt32Array(365, 342, 366, 367), PackedInt32Array(368, 246, 249, 369), PackedInt32Array(26, 287, 289, 370), PackedInt32Array(371, 57, 56, 372), PackedInt32Array(373, 371, 372, 374), PackedInt32Array(50, 49, 375), PackedInt32Array(376, 50, 375, 308), PackedInt32Array(377, 376, 308, 309), PackedInt32Array(72, 71, 378), PackedInt32Array(379, 72, 378, 380), PackedInt32Array(79, 78, 381, 382), PackedInt32Array(383, 203, 202, 219, 218), PackedInt32Array(106, 105, 384, 318), PackedInt32Array(319, 318, 384, 385, 386), PackedInt32Array(387, 386, 385, 388, 389), PackedInt32Array(389, 388, 390), PackedInt32Array(333, 40, 39, 391), PackedInt32Array(392, 124, 125, 393), PackedInt32Array(394, 395, 396, 397, 398, 399), PackedInt32Array(147, 89, 148), PackedInt32Array(400, 145, 144, 401), PackedInt32Array(400, 401, 402, 117), PackedInt32Array(118, 117, 402, 403, 404), PackedInt32Array(218, 214, 213, 405, 406), PackedInt32Array(407, 146, 145, 116), PackedInt32Array(407, 116, 119, 408), PackedInt32Array(171, 172, 408, 119, 409), PackedInt32Array(111, 110, 410, 411), PackedInt32Array(248, 247, 412, 413), PackedInt32Array(329, 108, 133, 326), PackedInt32Array(329, 328, 414), PackedInt32Array(415, 329, 414, 416), PackedInt32Array(159, 415, 416, 164), PackedInt32Array(226, 159, 164, 85), PackedInt32Array(163, 164, 302), PackedInt32Array(163, 302, 303, 417), PackedInt32Array(418, 419, 417, 303, 420), PackedInt32Array(406, 383, 218), PackedInt32Array(421, 406, 405), PackedInt32Array(421, 405, 92, 422), PackedInt32Array(292, 293, 422, 92, 423), PackedInt32Array(423, 92, 75, 424), PackedInt32Array(425, 424, 75, 426, 427), PackedInt32Array(75, 74, 426), PackedInt32Array(67, 66, 428, 429), PackedInt32Array(429, 428, 165, 320), PackedInt32Array(321, 320, 165, 150), PackedInt32Array(150, 167, 430, 151), PackedInt32Array(431, 151, 430, 432), PackedInt32Array(431, 432, 433, 434), PackedInt32Array(434, 433, 435, 393), PackedInt32Array(393, 435, 392), PackedInt32Array(105, 104, 149, 436), PackedInt32Array(436, 149, 152, 437), PackedInt32Array(436, 437, 438, 390), PackedInt32Array(303, 389, 390, 18, 20, 439), PackedInt32Array(46, 45, 440), PackedInt32Array(310, 46, 440), PackedInt32Array(441, 442, 356, 355, 443), PackedInt32Array(262, 263, 444, 445), PackedInt32Array(446, 445, 444), PackedInt32Array(447, 285, 257), PackedInt32Array(447, 257, 448, 449), PackedInt32Array(450, 449, 448, 451), PackedInt32Array(452, 413, 412), PackedInt32Array(398, 397, 35, 34), PackedInt32Array(453, 32, 37, 41), PackedInt32Array(454, 453, 41), PackedInt32Array(454, 41, 455, 456), PackedInt32Array(456, 455, 364, 363, 457), PackedInt32Array(456, 457, 458), PackedInt32Array(459, 460, 461, 462, 463), PackedInt32Array(464, 451, 448, 465), PackedInt32Array(466, 161, 160), PackedInt32Array(466, 160, 351, 350), PackedInt32Array(467, 348, 351), PackedInt32Array(467, 351, 238, 468), PackedInt32Array(468, 238, 237, 469), PackedInt32Array(470, 468, 469, 313), PackedInt32Array(471, 472, 473, 347), PackedInt32Array(411, 410, 474), PackedInt32Array(475, 411, 474, 232, 209), PackedInt32Array(476, 128, 127), PackedInt32Array(476, 127, 477), PackedInt32Array(478, 476, 477), PackedInt32Array(479, 478, 477, 291), PackedInt32Array(480, 377, 309, 481), PackedInt32Array(99, 98, 22, 482), PackedInt32Array(482, 22, 483, 484), PackedInt32Array(485, 484, 483, 486), PackedInt32Array(485, 486, 231, 232), PackedInt32Array(475, 209, 311, 312), PackedInt32Array(487, 475, 312, 488), PackedInt32Array(489, 487, 488, 490), PackedInt32Array(282, 94, 93), PackedInt32Array(491, 134, 137), PackedInt32Array(335, 334, 280, 281, 419, 418), PackedInt32Array(439, 420, 303), PackedInt32Array(439, 20, 492), PackedInt32Array(493, 439, 492, 358), PackedInt32Array(494, 52, 51), PackedInt32Array(494, 51, 495), PackedInt32Array(496, 494, 495), PackedInt32Array(374, 496, 495, 315), PackedInt32Array(373, 374, 315, 261), PackedInt32Array(215, 493, 358), PackedInt32Array(497, 357, 358, 498, 499), PackedInt32Array(500, 130, 129), PackedInt32Array(379, 380, 501, 502, 503), PackedInt32Array(73, 70, 346), PackedInt32Array(471, 347, 11, 504), PackedInt32Array(504, 11, 274, 244), PackedInt32Array(505, 273, 274), PackedInt32Array(505, 274, 506, 507), PackedInt32Array(508, 507, 506, 509), PackedInt32Array(508, 509, 21), PackedInt32Array(508, 21, 13), PackedInt32Array(464, 465, 508, 13, 510), PackedInt32Array(498, 18, 390, 438, 511), PackedInt32Array(498, 511, 499), PackedInt32Array(497, 499, 512, 93), PackedInt32Array(510, 13, 513), PackedInt32Array(514, 510, 513), PackedInt32Array(514, 513, 515, 516), PackedInt32Array(517, 516, 515, 518), PackedInt32Array(115, 339, 33), PackedInt32Array(519, 115, 114), PackedInt32Array(519, 114, 520), PackedInt32Array(82, 250, 83), PackedInt32Array(78, 83, 171, 409), PackedInt32Array(490, 409, 119, 489), PackedInt32Array(382, 212, 79), PackedInt32Array(488, 382, 381), PackedInt32Array(521, 373, 261, 522), PackedInt32Array(523, 521, 522, 307), PackedInt32Array(343, 523, 307), PackedInt32Array(524, 343, 342, 365), PackedInt32Array(524, 365, 265), PackedInt32Array(60, 524, 265, 525), PackedInt32Array(526, 283, 93, 527), PackedInt32Array(121, 166, 489, 331), PackedInt32Array(265, 264, 528, 199, 480, 444), PackedInt32Array(341, 340, 529, 530, 531), PackedInt32Array(532, 479, 291, 290, 39), PackedInt32Array(533, 251, 254, 314), PackedInt32Array(272, 271, 183, 188), PackedInt32Array(393, 125, 534, 535), PackedInt32Array(512, 535, 534, 527), PackedInt32Array(93, 512, 527), PackedInt32Array(526, 527, 394, 536), PackedInt32Array(137, 536, 394, 399, 491), PackedInt32Array(427, 491, 399, 537), PackedInt32Array(425, 427, 537, 338, 337), PackedInt32Array(425, 337, 187, 186), PackedInt32Array(222, 221, 220, 3), PackedInt32Array(488, 381, 490), PackedInt32Array(489, 119, 331), PackedInt32Array(330, 331, 538), PackedInt32Array(481, 446, 444), PackedInt32Array(539, 354, 353, 178, 177), PackedInt32Array(540, 541, 200, 199, 528), PackedInt32Array(404, 403, 542), PackedInt32Array(543, 368, 369, 341, 531, 544), PackedInt32Array(545, 38, 336, 546), PackedInt32Array(188, 545, 546, 547), PackedInt32Array(188, 547, 272), PackedInt32Array(356, 456, 458, 243, 242), PackedInt32Array(538, 548, 452, 412, 330), PackedInt32Array(2, 222, 3), PackedInt32Array(542, 2, 1), PackedInt32Array(404, 542, 1, 548, 549), PackedInt32Array(538, 549, 548), PackedInt32Array(544, 330, 412, 543), PackedInt32Array(530, 529, 550, 551), PackedInt32Array(366, 551, 550, 552), PackedInt32Array(366, 552, 503), PackedInt32Array(366, 503, 502), PackedInt32Array(366, 502, 367), PackedInt32Array(230, 365, 367, 227), PackedInt32Array(278, 277, 553, 554), PackedInt32Array(554, 553, 555, 440), PackedInt32Array(310, 440, 555, 275), PackedInt32Array(29, 310, 255, 556, 30), PackedInt32Array(370, 27, 26), PackedInt32Array(557, 370, 289, 517, 558, 559), PackedInt32Array(519, 520, 456, 356, 188), PackedInt32Array(234, 533, 314), PackedInt32Array(313, 314, 349, 470), PackedInt32Array(560, 313, 469), PackedInt32Array(560, 469, 500, 129), PackedInt32Array(561, 560, 129), PackedInt32Array(561, 129, 562), PackedInt32Array(561, 562, 532, 39), PackedInt32Array(39, 290, 391), PackedInt32Array(333, 391, 16), PackedInt32Array(563, 333, 332), PackedInt32Array(563, 332, 564, 184), PackedInt32Array(184, 564, 185), PackedInt32Array(188, 187, 519), PackedInt32Array(356, 242, 352), PackedInt32Array(515, 441, 443, 518), PackedInt32Array(517, 518, 558), PackedInt32Array(459, 557, 559, 460), PackedInt32Array(463, 462, 539, 177), PackedInt32Array(176, 179, 565), PackedInt32Array(47, 176, 565), PackedInt32Array(44, 47, 565, 566), PackedInt32Array(44, 566, 541, 540), PackedInt32Array(480, 481, 444), PackedInt32Array(265, 444, 567), PackedInt32Array(265, 567, 525), PackedInt32Array(60, 525, 61)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-2422, 560, -2327, 985, -1965, 1607, -1444, 1709, 924, 1385, 1000, 966, 1134, 668, 1267, -805, 816, -1186, -1552, -882, -1578, -494)])
+source_geometry_group_name = &"navigation_polygon_source_group"
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_84lev"]
+polygon = PackedVector2Array(-670.5, -240.5, -664.5, -226.5, -491, -267, -473.5, -245.5, -435.5, -260.5, -432.5, -314, -447, -313.5, -447.5, -289.5)
+
+[node name="Map" type="Node2D"]
+script = ExtResource("1_oo8gj")
+
+[node name="Staticbody Polygons" type="StaticBody2D" parent="."]
+collision_layer = 3
+collision_mask = 3
+
+[node name="Wall" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-16, 37, -21, -37, -69, -46, -100, -19, -129, 31, -85, 78)
+
+[node name="Wall2" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-148, -5, -118, -43, -79, -66, -159, -70, -168, -100, 23, -83, 22, 11, 87, -23, 72, -117, 101, -117, 132, 50, 99, 15, 28, 60, 91, 120, 174, 54, 122, -175, -220, -123)
+
+[node name="Wall3" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-204, -26, -170, 11, -225, 56, -300, -45, -232, -61)
+
+[node name="Wall4" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-220, 95, -143, 62, -88, 119, -32, 94, 23, 188, -27, 211, -152, 124, -258, 153, -296, 114, -332, 52, -291, 23)
+
+[node name="Wall5" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-11, 77, 4, 68, 92, 164, 129.5, 177.5, 79, 211)
+
+[node name="Wall6" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(189, -13, 284, 25, 268, 89, 96, 230, 71, 284, 273, 148, 306.5, -31, 243, -58, 364, -151, 319, -159, 220, -90, 202, -164, 268, -192, 262, -223, 16, -213, 18, -180, 149, -200)
+
+[node name="Wall7" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(59.5, 244, 27, 214, -41, 244, -148, 151, -230, 163, -186, 216, -127, 227, -32, 310)
+
+[node name="Polygon2D" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-350, 16, -318, -5, -350, -91, -303, -107, -350, -255, -458, -199)
+
+[node name="Polygon2D2" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-289, -76, -233, -88, -269, -161, -165, -179, -114, -230, -108, -349, -162, -334, -146, -241, -302, -214, -274, -112)
+
+[node name="Polygon2D3" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-77, -256, 13, -295, 16, -261, 162, -251, 104, -326, 2, -399, -61, -360)
+
+[node name="Polygon2D4" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(180, -240, 307, -240, 295, -183.5, 365, -179, 348, -289, 262, -278, 199, -367)
+
+[node name="Polygon2D5" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+position = Vector2(11, -6)
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-395, 13, -336, 124, -216, 231, -282, 269, -344, 199, -386, 114, -445, 138, -397.61, 245.216, -547, 374, -476, 429, -558, 450, -595, 349, -516, 257, -602, 153, -556, 129, -483, 221, -451, 203, -531, 63, -491, 42, -461, 95, -435, 86, -471, 18)
+
+[node name="Polygon2D6" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-500, 365, -421, 296, -329, 326, -352, 439, -440, 418)
+
+[node name="Polygon2D7" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-500, 483, -425, 444, -323, 472, -309, 374, -200, 345, -241, 271, -167, 236, -68, 307, -69, 356, -250, 399, -259, 496, -321, 580, -408, 495, -484, 562)
+
+[node name="Polygon2D8" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-229, 489, -215, 413, -86, 383, -46, 476, -61, 524)
+
+[node name="Polygon2D11" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(353, 448, 322, 237, 182, 264, 283, 425)
+
+[node name="Polygon2D57" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(93, 559, 96, 662, 190, 659, 333, 624, 337, 494, 276, 468, 258, 554, 178, 590)
+
+[node name="Polygon2D9" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-27.7592, 563.267, -13, 462, -43, 408, 43, 436, 53, 680, -58, 696, -143, 614)
+
+[node name="Polygon2D37" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-433, 574, -387, 568, -317, 610, -245, 550, -193, 620, -351, 670)
+
+[node name="Polygon2D10" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-32, 338, -33, 371, 79, 393, 89, 536, 148, 513, 118, 283)
+
+[node name="Polygon2D58" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(142, 305, 171, 415, 231, 405, 173, 279)
+
+[node name="Polygon2D12" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(165, 438, 184, 557, 225, 525, 234, 434)
+
+[node name="Polygon2D13" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-404, -29, -501, -247, -566, -192, -537, -137)
+
+[node name="Polygon2D17" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(273, 196, 282, 213, 146, 254)
+
+[node name="Polygon2D56" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-540, -111, -540, -111, -482, -17, -421, -17)
+
+[node name="Polygon2D16" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(339, -34, 343, -9, 379, -2, 350, 171, 324, 154, 316, 196, 377, 212, 416, -32)
+
+[node name="Polygon2D14" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(393, -421, 416, -333, 463, -321, 437, -479, 298, -463, 335, -415)
+
+[node name="Polygon2D52" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(131, -469, 112, -385, 159, -295.5, 176, -396, 271, -413, 247, -450)
+
+[node name="Polygon2D27" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(86, -381, 77, -465, -41, -457)
+
+[node name="Polygon2D53" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-175, -364, -90, -384, -43, -418, -137, -484, -250, -486)
+
+[node name="Polygon2D28" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-291, -246, -185, -267, -204, -355, -320, -440, -395, -417, -398, -377, -291, -319)
+
+[node name="Polygon2D15" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-665, -226, -491, -267, -473, -245, -435, -260, -427, -407, -446, -393, -448, -290, -671, -241)
+
+[node name="Polygon2D18" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(491, 314, 512, 178, 423, 179, 406, 241, 383, 234, 407, 350)
+
+[node name="Polygon2D40" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(565, -300, 496, -332, 490, -83, 443, -19, 437, 49, 517, 46)
+
+[node name="Polygon2D31" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(379, 469, 360, 605, 404, 605, 409, 461)
+
+[node name="Polygon2D19" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-724, 280, -614, 170, -635, 121, -543, 94, -576, 23, -638, -46, -721, 93, -717, 134, -779, 243)
+
+[node name="Polygon2D20" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-794, 252, -616.005, 423.183, -677, 538, -617, 564, -667, 598, -756, 560, -692, 450, -851, 335, -875, 269)
+
+[node name="Polygon2D21" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-512, 664, -502, 576, -450, 620, -398, 718, -356, 706, -246, 672, -359, 770, -433, 776, -468, 700, -537, 718, -520, 782, -576, 790, -596, 670)
+
+[node name="Polygon2D45" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-600, 584, -661, 616, -730, 596, -635, 653, -556, 624)
+
+[node name="Polygon2D22" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-780, 586, -739, 436, -834, 372, -933, 365, -956, 492, -880, 509)
+
+[node name="Polygon2D23" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-709, 647, -636, 697, -698, 698, -765, 795, -832, 764, -857, 705, -745, 713)
+
+[node name="Polygon2D44" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-674, 728, -732, 784, -732, 797, -602, 796, -619, 726)
+
+[node name="Polygon2D42" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-882, 534, -822, 582, -741, 645, -751, 680, -827, 611, -954, 570, -938, 521)
+
+[node name="Polygon2D41" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-1038, 364, -1061, 309, -1089, 321, -1021, 529, -1051, 518, -1119, 306, -1046, 246, -995, 389)
+
+[node name="Polygon2D33" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+position = Vector2(60, 12)
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(376, -311, 379, -200, 404, -202, 407, -314)
+
+[node name="Polygon2D24" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-978, 386, -940, 324, -876, 348, -922, 254, -826, 230, -745, 141, -908, 97, -1004, 292)
+
+[node name="Polygon2D34" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-956, 603, -984, 566, -1028, 553, -936, 735, -860, 776, -919, 644, -859, 647, -835, 685, -774, 696, -856, 614)
+
+[node name="Polygon2D29" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(391, -296, 390, -128, 297, -66, 365, -58, 411, -115, 419, -304, 388, -339)
+
+[node name="Polygon2D43" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-1041, 389, -1002, 527, -976, 541, -970, 505, -990, 430)
+
+[node name="Polygon2D30" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(434, -162, 431, -119, 393, -49, 470, -88, 474, -162)
+
+[node name="Polygon2D32" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-773, -128, -896, 77, -747, 120, -740, 79, -701, 16, -739, -31, -776, 71, -838, 47, -759, -69)
+
+[node name="Polygon2D26" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-765, -151, -694, -8, -661, -84, -723, -213)
+
+[node name="Polygon2D36" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-176, 639, -303, 766, -206, 760, -102, 707)
+
+[node name="Polygon2D38" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-242, 516, -173, 601, -69, 550)
+
+[node name="Polygon2D25" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-1158, 290, -1068, 190, -1036, 222, -716, -262, -720, -426, -458, -447, -421, -425, -378, -486, -124, -515, -74, -476, 460, -516, 504, -364, 602, -346, 516, 344, 460, 364, 462, 632, -72, 736, -200, 792, -788, 824, -948, 762, -1137, 459, -1168, 491, -980, 816, -718, 874, 476, 738, 624, 178, 676, -418, 470, -600, -788, -476, -914, -130, -1220, 266, -1176, 512, -1118, 486)
+
+[node name="Polygon2D39" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-595, 428, -630, 523, -552, 578, -536, 493)
+
+[node name="Polygon2D47" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-600, 186, -699, 300, -639, 346, -633, 270, -543, 254)
+
+[node name="Polygon2D48" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-415, 142, -369, 239, -342, 223, -328, 233, -383, 133)
+
+[node name="Polygon2D46" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-549, 273, -617, 279, -630, 376, -604, 397, -598, 321)
+
+[node name="Polygon2D49" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(105, 137, 152, 163, 239, 81, 259, 29, 190, 14, 189, 61)
+
+[node name="Polygon2D50" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(233, -380, 270, -303, 360, -310, 295, -340)
+
+[node name="Polygon2D51" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(273, -390, 360, -341, 377, -397)
+
+[node name="Polygon2D55" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-388, 286, -345, 244, -324, 244, -241, 324, -314, 356, -296, 295)
+
+[node name="Polygon2D54" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-77, -237, -126, -161, -14, -182, 1, -269)
+
+[node name="Polygon2D59" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(343, 246, 379, 420, 431, 421, 428, 366, 398, 374, 367, 237)
+
+[node name="Polygon2D60" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(439, 82, 431, 143, 479, 154, 511, 114, 491, 74)
+
+[node name="Polygon2D61" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(316.5, 12, 354, 24.5, 336, 135, 315, 126, 300, 185, 288, 167)
+
+[node name="Polygon2D62" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-686, -405, -678, -282, -613, -414)
+
+[node name="Polygon2D64" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-521, -372, -557, -319, -549, -296, -490, -302, -461, -346)
+
+[node name="Polygon2D63" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-570, -412, -645, -279, -608, -286, -552, -394, -468, -399, -461, -427)
+
+[node name="Polygon2D65" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-400, -341, -407, -251, -357, -282, -323, -252, -320, -309)
+
+[node name="Polygon2D66" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-359, -471, -390, -440, -305, -465, -236, -399, -275, -486)
+
+[node name="Polygon2D67" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-640, -199, -655, -125, -543, 20, -502, 10, -574, -124)
+
+[node name="Polygon2D68" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-711, -236, -678, -168, -668, -199)
+
+[node name="Polygon2D69" type="CollisionPolygon2D" parent="Staticbody Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-635, -214, -563, -136, -592, -212, -545, -237)
+
+[node name="Polygons" type="NavigationRegion2D" parent="."]
+modulate = Color(0.0627451, 0.152941, 0.2, 1)
+navigation_polygon = SubResource("NavigationPolygon_rih41")
+
+[node name="Wall" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-16, 37, -21, -37, -69, -46, -100, -19, -129, 31, -85, 78)
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="Polygons/Wall"]
+occluder = SubResource("OccluderPolygon2D_84lev")
+
+[node name="Wall2" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-148, -5, -118, -43, -79, -66, -159, -70, -168, -100, 23, -83, 22, 11, 87, -23, 72, -117, 101, -117, 132, 50, 99, 15, 28, 60, 91, 120, 174, 54, 122, -175, -220, -123)
+
+[node name="Wall3" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-204, -26, -170, 11, -225, 56, -300, -45, -232, -61)
+
+[node name="Wall4" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-220, 95, -143, 62, -88, 119, -32, 94, 23, 188, -27, 211, -152, 124, -258, 153, -296, 114, -332, 52, -291, 23)
+
+[node name="Wall5" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-11, 77, 4, 68, 92, 164, 129.5, 177.5, 79, 211)
+
+[node name="Wall6" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(189, -13, 284, 25, 268, 89, 96, 230, 71, 284, 273, 148, 306.5, -31, 243, -58, 364, -151, 319, -159, 220, -90, 202, -164, 268, -192, 262, -223, 16, -213, 18, -180, 149, -200)
+
+[node name="Wall7" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(59.5, 244, 27, 214, -41, 244, -148, 151, -230, 163, -186, 216, -127, 227, -32, 310)
+
+[node name="Polygon2D" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-350, 16, -318, -5, -350, -91, -303, -107, -350, -255, -458, -199)
+
+[node name="Polygon2D2" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-289, -76, -233, -88, -269, -161, -165, -179, -114, -230, -108, -349, -162, -334, -146, -241, -302, -214, -274, -112)
+
+[node name="Polygon2D3" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-77, -256, 13, -295, 16, -261, 162, -251, 104, -326, 2, -399, -61, -360)
+
+[node name="Polygon2D4" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(180, -240, 307, -240, 295, -183.5, 365, -179, 348, -289, 262, -278, 199, -367)
+
+[node name="Polygon2D5" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+position = Vector2(11, -6)
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-395, 13, -336, 124, -216, 231, -282, 269, -344, 199, -386, 114, -445, 138, -397.61, 245.216, -547, 374, -476, 429, -558, 450, -595, 349, -516, 257, -602, 153, -556, 129, -483, 221, -451, 203, -531, 63, -491, 42, -461, 95, -435, 86, -471, 18)
+
+[node name="Polygon2D6" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-500, 365, -421, 296, -329, 326, -352, 439, -440, 418)
+
+[node name="Polygon2D7" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-500, 483, -425, 444, -323, 472, -309, 374, -200, 345, -241, 271, -167, 236, -68, 307, -69, 356, -250, 399, -259, 496, -321, 580, -408, 495, -484, 562)
+
+[node name="Polygon2D8" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-229, 489, -215, 413, -86, 383, -46, 476, -61, 524)
+
+[node name="Polygon2D11" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(353, 448, 322, 237, 182, 264, 283, 425)
+
+[node name="Polygon2D57" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(93, 559, 96, 662, 190, 659, 333, 624, 337, 494, 276, 468, 258, 554, 178, 590)
+
+[node name="Polygon2D9" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-27.7592, 563.267, -13, 462, -43, 408, 43, 436, 53, 680, -58, 696, -143, 614)
+
+[node name="Polygon2D37" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-433, 574, -387, 568, -317, 610, -245, 550, -193, 620, -351, 670)
+
+[node name="Polygon2D10" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-32, 338, -33, 371, 79, 393, 89, 536, 148, 513, 118, 283)
+
+[node name="Polygon2D58" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(142, 305, 171, 415, 231, 405, 173, 279)
+
+[node name="Polygon2D12" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(165, 438, 184, 557, 225, 525, 234, 434)
+
+[node name="Polygon2D13" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-404, -29, -501, -247, -566, -192, -537, -137)
+
+[node name="Polygon2D17" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(273, 196, 282, 213, 146, 254)
+
+[node name="Polygon2D56" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-540, -111, -540, -111, -482, -17, -421, -17)
+
+[node name="Polygon2D16" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(339, -34, 343, -9, 379, -2, 350, 171, 324, 154, 316, 196, 377, 212, 416, -32)
+
+[node name="Polygon2D14" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(393, -421, 416, -333, 463, -321, 437, -479, 298, -463, 335, -415)
+
+[node name="Polygon2D52" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(131, -469, 112, -385, 159, -295.5, 176, -396, 271, -413, 247, -450)
+
+[node name="Polygon2D27" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(86, -381, 77, -465, -41, -457)
+
+[node name="Polygon2D53" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-175, -364, -90, -384, -43, -418, -137, -484, -250, -486)
+
+[node name="Polygon2D28" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-291, -246, -185, -267, -204, -355, -320, -440, -395, -417, -398, -377, -291, -319)
+
+[node name="Polygon2D15" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-665, -226, -491, -267, -473, -245, -435, -260, -427, -407, -446, -393, -448, -290, -671, -241)
+
+[node name="Polygon2D18" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(491, 314, 512, 178, 423, 179, 406, 241, 383, 234, 407, 350)
+
+[node name="Polygon2D40" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(565, -300, 496, -332, 490, -83, 443, -19, 437, 49, 517, 46)
+
+[node name="Polygon2D31" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(379, 469, 360, 605, 404, 605, 409, 461)
+
+[node name="Polygon2D19" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-724, 280, -614, 170, -635, 121, -543, 94, -576, 23, -638, -46, -721, 93, -717, 134, -779, 243)
+
+[node name="Polygon2D20" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-794, 252, -616.005, 423.183, -677, 538, -617, 564, -667, 598, -756, 560, -692, 450, -851, 335, -875, 269)
+
+[node name="Polygon2D21" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-512, 664, -502, 576, -450, 620, -398, 718, -356, 706, -246, 672, -359, 770, -433, 776, -468, 700, -537, 718, -520, 782, -576, 790, -596, 670)
+
+[node name="Polygon2D45" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-600, 584, -661, 616, -730, 596, -635, 653, -556, 624)
+
+[node name="Polygon2D22" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-780, 586, -739, 436, -834, 372, -933, 365, -956, 492, -880, 509)
+
+[node name="Polygon2D23" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-709, 647, -636, 697, -698, 698, -765, 795, -832, 764, -857, 705, -745, 713)
+
+[node name="Polygon2D44" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-674, 728, -732, 784, -732, 797, -602, 796, -619, 726)
+
+[node name="Polygon2D42" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-882, 534, -822, 582, -741, 645, -751, 680, -827, 611, -954, 570, -938, 521)
+
+[node name="Polygon2D41" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-1038, 364, -1061, 309, -1089, 321, -1021, 529, -1051, 518, -1119, 306, -1046, 246, -995, 389)
+
+[node name="Polygon2D33" type="Polygon2D" parent="Polygons"]
+position = Vector2(60, 12)
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(376, -311, 379, -200, 404, -202, 407, -314)
+
+[node name="Polygon2D24" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-978, 386, -940, 324, -876, 348, -922, 254, -826, 230, -745, 141, -908, 97, -1004, 292)
+
+[node name="Polygon2D34" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-956, 603, -984, 566, -1028, 553, -936, 735, -860, 776, -919, 644, -859, 647, -835, 685, -774, 696, -856, 614)
+
+[node name="Polygon2D29" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(391, -296, 390, -128, 297, -66, 365, -58, 411, -115, 419, -304, 388, -339)
+
+[node name="Polygon2D43" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-1041, 389, -1002, 527, -976, 541, -970, 505, -990, 430)
+
+[node name="Polygon2D30" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(434, -162, 431, -119, 393, -49, 470, -88, 474, -162)
+
+[node name="Polygon2D32" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-773, -128, -896, 77, -747, 120, -740, 79, -701, 16, -739, -31, -776, 71, -838, 47, -759, -69)
+
+[node name="Polygon2D26" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-765, -151, -694, -8, -661, -84, -723, -213)
+
+[node name="Polygon2D36" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-176, 639, -303, 766, -206, 760, -102, 707)
+
+[node name="Polygon2D38" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-242, 516, -173, 601, -69, 550)
+
+[node name="Polygon2D25" type="Polygon2D" parent="Polygons"]
+texture_repeat = 2
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-1158, 290, -1068, 190, -1036, 222, -716, -262, -720, -426, -458, -447, -421, -425, -378, -486, -124, -515, -74, -476, 460, -516, 504, -364, 602, -346, 516, 344, 460, 364, 462, 632, -72, 736, -200, 792, -788, 824, -948, 762, -1137, 459, -1168, 491, -980, 816, -718, 874, 476, 738, 624, 178, 676, -418, 470, -600, -788, -476, -914, -130, -1220, 266, -1176, 512, -1118, 486)
+
+[node name="Polygon2D39" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-595, 428, -630, 523, -552, 578, -536, 493)
+
+[node name="Polygon2D47" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-600, 186, -699, 300, -639, 346, -633, 270, -543, 254)
+
+[node name="Polygon2D48" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-415, 142, -369, 239, -349, 223.5, -335, 230.5, -383, 133)
+
+[node name="Polygon2D46" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-549, 273, -617, 279, -630, 376, -604, 397, -598, 321)
+
+[node name="Polygon2D49" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(105, 137, 152, 163, 239, 81, 259, 29, 190, 14, 189, 61)
+
+[node name="Polygon2D50" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(233, -380, 270, -303, 360, -310, 295, -340)
+
+[node name="Polygon2D51" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(273, -390, 360, -341, 377, -397)
+
+[node name="Polygon2D55" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-388, 286, -345, 244, -324, 244, -241, 324, -314, 356, -296, 295)
+
+[node name="Polygon2D54" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-77, -237, -126, -161, -14, -182, 1, -269)
+
+[node name="Polygon2D59" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(343, 246, 379, 420, 431, 421, 428, 366, 398, 374, 367, 237)
+
+[node name="Polygon2D60" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(439, 82, 431, 143, 479, 154, 511, 114, 491, 74)
+
+[node name="Polygon2D61" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(316.5, 12, 354, 24.5, 336, 135, 315, 126, 300, 185, 288, 167)
+
+[node name="Polygon2D62" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-686, -405, -678, -282, -613, -414)
+
+[node name="Polygon2D64" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-521, -372, -557, -319, -549, -296, -490, -302, -461, -346)
+
+[node name="Polygon2D63" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-570, -412, -645, -279, -608, -286, -552, -394, -468, -399, -461, -427)
+
+[node name="Polygon2D65" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-400, -341, -407, -251, -357, -282, -323, -252, -320, -309)
+
+[node name="Polygon2D66" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-359, -471, -390, -440, -305, -465, -236, -399, -275, -486)
+
+[node name="Polygon2D67" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-640, -199, -655, -125, -543, 20, -502, 10, -574, -124)
+
+[node name="Polygon2D68" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-711, -236, -678, -168, -668, -199)
+
+[node name="Polygon2D69" type="Polygon2D" parent="Polygons"]
+scale = Vector2(2, 2)
+polygon = PackedVector2Array(-635, -214, -563, -136, -592, -212, -545, -237)

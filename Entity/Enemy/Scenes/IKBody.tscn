@@ -1,0 +1,170 @@
+[gd_scene load_steps=16 format=3 uid="uid://dvaectp7mqfst"]
+
+[ext_resource type="Material" uid="uid://xdg3i3bmh4te" path="res://Visual Effects/Outline Material.tres" id="1_8gr6u"]
+[ext_resource type="Script" path="res://IK/Entity/Body/CrawlerBody/WalkerBody.gd" id="2_06e5m"]
+[ext_resource type="Script" path="res://IK/Limbs/Limb/IK Limb/Leg IK Limb/LegIKObject.gd" id="3_av20n"]
+[ext_resource type="PackedScene" uid="uid://cg0a3w350jvsy" path="res://IK/Limbs/Bone/BoneNode.tscn" id="4_co5if"]
+[ext_resource type="Script" path="res://IK/Limbs/Bone/resource/Textured Line Bone Resource.gd" id="5_h72bi"]
+[ext_resource type="Script" path="res://IK/Limbs/Limb/LimbObject.gd" id="6_0ay52"]
+[ext_resource type="Script" path="res://IK/Limbs/Bone/resource/Textured Bone Resource.gd" id="7_h6u3l"]
+[ext_resource type="Script" path="res://IK/Limbs/Bone/resource/Formated Texture Resource.gd" id="8_0gsiw"]
+[ext_resource type="Texture2D" uid="uid://brdgdp6aiwcft" path="res://Art/Parasite/walker.png" id="9_potwa"]
+
+[sub_resource type="Resource" id="Resource_gv7pk"]
+script = ExtResource("5_h72bi")
+tile = true
+line_color = Color(0, 0, 0, 1)
+line_width = 10.0
+bone_length = 12.5
+bone_width = 10.0
+rotation_bearing = 0.0
+next_bone = NodePath("../Texture2")
+constraint_lower = -360.0
+constraint_upper = 720.0
+visible_collision = false
+
+[sub_resource type="Resource" id="Resource_x8g2j"]
+script = ExtResource("5_h72bi")
+tile = true
+line_color = Color(0, 0, 0, 1)
+line_width = 10.0
+bone_length = 40.0
+bone_width = 10.0
+rotation_bearing = 0.0
+next_bone = NodePath("")
+constraint_lower = -360.0
+constraint_upper = 720.0
+visible_collision = false
+
+[sub_resource type="Resource" id="Resource_n5dwj"]
+script = ExtResource("5_h72bi")
+tile = true
+line_color = Color(0, 0, 0, 1)
+line_width = 10.0
+bone_length = 25.0
+bone_width = 10.0
+rotation_bearing = 0.0
+next_bone = NodePath("../Texture2")
+constraint_lower = -360.0
+constraint_upper = 720.0
+visible_collision = false
+
+[sub_resource type="Resource" id="Resource_vwsvu"]
+script = ExtResource("5_h72bi")
+tile = true
+line_color = Color(0, 0, 0, 1)
+line_width = 10.0
+bone_length = 80.0
+bone_width = 10.0
+rotation_bearing = 0.0
+next_bone = NodePath("")
+constraint_lower = -360.0
+constraint_upper = 720.0
+visible_collision = false
+
+[sub_resource type="Resource" id="Resource_nnqqy"]
+script = ExtResource("8_0gsiw")
+offset = Vector2(0, -15)
+rotation = 0.0
+scale = Vector2(2, 2)
+texture = ExtResource("9_potwa")
+modulate = Color(1, 1, 1, 1)
+
+[sub_resource type="Resource" id="Resource_ybe1v"]
+script = ExtResource("7_h6u3l")
+textures = Array[ExtResource("8_0gsiw")]([SubResource("Resource_nnqqy")])
+bone_length = 24.0
+bone_width = 24.0
+rotation_bearing = 0.0
+next_bone = NodePath("")
+constraint_lower = 0.0
+constraint_upper = 360.0
+visible_collision = true
+
+[node name="Body" type="Node2D"]
+material = ExtResource("1_8gr6u")
+script = ExtResource("2_06e5m")
+vertical_offset = 70.0
+
+[node name="Leg" type="RigidBody2D" parent="."]
+z_index = -1
+use_parent_material = true
+position = Vector2(131, 1)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("3_av20n")
+distance_from_target_before_stepping = 50.0
+accept_distance = 15.0
+
+[node name="Texture1" parent="Leg" instance=ExtResource("4_co5if")]
+use_parent_material = true
+collision_layer = 0
+collision_mask = 2
+bone_resource = SubResource("Resource_gv7pk")
+
+[node name="Texture2" parent="Leg" instance=ExtResource("4_co5if")]
+use_parent_material = true
+position = Vector2(-121, 96)
+collision_layer = 0
+collision_mask = 2
+bone_resource = SubResource("Resource_x8g2j")
+
+[node name="Leg2" type="RigidBody2D" parent="."]
+z_index = -1
+use_parent_material = true
+position = Vector2(131, 1)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("3_av20n")
+distance_from_target_before_stepping = 50.0
+accept_distance = 15.0
+
+[node name="Texture1" parent="Leg2" instance=ExtResource("4_co5if")]
+use_parent_material = true
+collision_layer = 0
+collision_mask = 2
+bone_resource = SubResource("Resource_n5dwj")
+
+[node name="Texture2" parent="Leg2" instance=ExtResource("4_co5if")]
+use_parent_material = true
+position = Vector2(-121, 96)
+collision_layer = 0
+collision_mask = 2
+bone_resource = SubResource("Resource_vwsvu")
+
+[node name="BodyLimb" type="RigidBody2D" parent="."]
+use_parent_material = true
+collision_mask = 3
+script = ExtResource("6_0ay52")
+
+[node name="BoneNode" parent="BodyLimb" instance=ExtResource("4_co5if")]
+use_parent_material = true
+collision_layer = 0
+collision_mask = 2
+bone_resource = SubResource("Resource_ybe1v")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+enabled = false
+
+[node name="left1" type="RayCast2D" parent="."]
+target_position = Vector2(-40, -50)
+collision_mask = 2
+
+[node name="left2" type="RayCast2D" parent="."]
+target_position = Vector2(-50, 70)
+collision_mask = 2
+
+[node name="right1" type="RayCast2D" parent="."]
+target_position = Vector2(40, -50)
+collision_mask = 2
+
+[node name="right2" type="RayCast2D" parent="."]
+target_position = Vector2(50, 70)
+collision_mask = 2
+
+[node name="Transform" type="RemoteTransform2D" parent="."]
+update_scale = false
+
+[node name="Navigation" type="NavigationAgent2D" parent="."]
+path_postprocessing = 1
+debug_path_custom_color = Color(0.560784, 0.678431, 1, 1)

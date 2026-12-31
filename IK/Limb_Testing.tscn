@@ -1,0 +1,415 @@
+[gd_scene load_steps=19 format=3 uid="uid://b3nwyiw6o41io"]
+
+[ext_resource type="Script" path="res://IK/Limbs/Limb/IK Limb/Leg IK Limb/LegIKObject.gd" id="1_cvrh1"]
+[ext_resource type="PackedScene" uid="uid://cg0a3w350jvsy" path="res://IK/Limbs/Bone/BoneNode.tscn" id="2_x4gwv"]
+[ext_resource type="Script" path="res://IK/Entity/Body/CrawlerBody/Crawler Body Object.gd" id="5_a8n3u"]
+[ext_resource type="Script" path="res://IK/Limbs/Limb/LimbObject.gd" id="6_bhcmc"]
+[ext_resource type="Script" path="res://IK/Limbs/Bone/resource/Textured Line Bone Resource.gd" id="6_ocn62"]
+[ext_resource type="Script" path="res://IK/Limbs/Bone/resource/Textured Bone Resource.gd" id="7_siq35"]
+[ext_resource type="Script" path="res://IK/Limbs/Bone/resource/Formated Texture Resource.gd" id="8_lecf2"]
+[ext_resource type="Texture2D" uid="uid://p16omolcvvil" path="res://Art/Parasite/Parasite.png" id="11_32txr"]
+[ext_resource type="Script" path="res://IK/Limbs/Step Cast/Stepping Target Raycast.gd" id="13_ikb7q"]
+[ext_resource type="Script" path="res://IK/Limbs/Step Cast/Step Target Raycast Resource.gd" id="14_lyvle"]
+
+[sub_resource type="Resource" id="Resource_6vunc"]
+script = ExtResource("6_ocn62")
+tile = true
+line_color = Color(0.505882, 0.505882, 0.505882, 1)
+line_width = 16.0
+bone_length = 50.0
+bone_width = 30.0
+rotation_bearing = 0.0
+next_bone = NodePath("../Texture2")
+constraint_lower = 0.0
+constraint_upper = 360.0
+visible_collision = false
+
+[sub_resource type="Resource" id="Resource_fu76h"]
+script = ExtResource("6_ocn62")
+tile = true
+line_color = Color(1, 1, 1, 1)
+line_width = 20.0
+bone_length = 96.0
+bone_width = 30.0
+rotation_bearing = 0.0
+next_bone = NodePath("")
+constraint_lower = 0.0
+constraint_upper = 180.0
+visible_collision = false
+
+[sub_resource type="Resource" id="Resource_nnqqy"]
+script = ExtResource("8_lecf2")
+offset = Vector2(0, -15)
+rotation = 0.0
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("11_32txr")
+modulate = Color(1, 1, 1, 1)
+
+[sub_resource type="Resource" id="Resource_puvxh"]
+script = ExtResource("7_siq35")
+textures = Array[ExtResource("8_lecf2")]([SubResource("Resource_nnqqy")])
+bone_length = 60.0
+bone_width = 60.0
+rotation_bearing = 0.0
+next_bone = NodePath("")
+constraint_lower = 0.0
+constraint_upper = 360.0
+visible_collision = true
+
+[sub_resource type="Resource" id="Resource_cl8ki"]
+script = ExtResource("14_lyvle")
+max_total_distance = 400.0
+debug_enable = false
+primary_ray_distance = 150.0
+primary_scatter_lower_range = 0.0
+primary_scatter_upper_range = 30.0
+primary_scatter_range_offset = -15.0
+check_from_leg = false
+ideal_step_pos_length = 100.0
+ideal_step_pos_local_bearing = 120.0
+collide_with = 2
+
+[sub_resource type="Resource" id="Resource_gncsa"]
+script = ExtResource("14_lyvle")
+max_total_distance = 400.0
+debug_enable = false
+primary_ray_distance = 150.0
+primary_scatter_lower_range = 0.0
+primary_scatter_upper_range = 30.0
+primary_scatter_range_offset = -15.0
+check_from_leg = false
+ideal_step_pos_length = 100.0
+ideal_step_pos_local_bearing = 230.0
+collide_with = 2
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vifun"]
+size = Vector2(400, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8t2ds"]
+
+[node name="LimbTesting" type="Node2D"]
+
+[node name="Spider" type="Node2D" parent="."]
+
+[node name="Body" type="Node2D" parent="Spider"]
+position = Vector2(-132, -37)
+script = ExtResource("5_a8n3u")
+vertical_offset = 70.0
+
+[node name="Leg" type="RigidBody2D" parent="Spider/Body"]
+z_index = -1
+position = Vector2(131, 1)
+collision_mask = 2
+script = ExtResource("1_cvrh1")
+distance_from_target_before_stepping = 50.0
+height = 20.0
+accept_distance = 15.0
+
+[node name="Texture1" parent="Spider/Body/Leg" instance=ExtResource("2_x4gwv")]
+collision_mask = 2
+bone_resource = SubResource("Resource_6vunc")
+
+[node name="Texture2" parent="Spider/Body/Leg" instance=ExtResource("2_x4gwv")]
+position = Vector2(-121, 96)
+collision_mask = 2
+bone_resource = SubResource("Resource_fu76h")
+
+[node name="BodyLimb" type="RigidBody2D" parent="Spider/Body"]
+script = ExtResource("6_bhcmc")
+
+[node name="BoneNode" parent="Spider/Body/BodyLimb" instance=ExtResource("2_x4gwv")]
+collision_mask = 2
+bone_resource = SubResource("Resource_puvxh")
+
+[node name="Camera2D" type="Camera2D" parent="Spider/Body"]
+
+[node name="right_ray1" type="Node2D" parent="Spider/Body"]
+script = ExtResource("13_ikb7q")
+src = SubResource("Resource_cl8ki")
+local_rotation_offset = -30.0
+attempts = 10
+
+[node name="right_ray2" type="Node2D" parent="Spider/Body"]
+script = ExtResource("13_ikb7q")
+src = SubResource("Resource_cl8ki")
+local_rotation_offset = -30.0
+attempts = 10
+
+[node name="right_ray3" type="Node2D" parent="Spider/Body"]
+script = ExtResource("13_ikb7q")
+src = SubResource("Resource_cl8ki")
+local_rotation_offset = -30.0
+attempts = 10
+
+[node name="right_ray4" type="Node2D" parent="Spider/Body"]
+script = ExtResource("13_ikb7q")
+debug_enable = true
+src = SubResource("Resource_cl8ki")
+local_rotation_offset = -30.0
+attempts = 10
+
+[node name="left_ray1" type="Node2D" parent="Spider/Body"]
+script = ExtResource("13_ikb7q")
+src = SubResource("Resource_gncsa")
+local_rotation_offset = -30.0
+inverted = true
+attempts = 10
+
+[node name="left_ray2" type="Node2D" parent="Spider/Body"]
+script = ExtResource("13_ikb7q")
+src = SubResource("Resource_gncsa")
+local_rotation_offset = -30.0
+inverted = true
+attempts = 10
+
+[node name="left_ray3" type="Node2D" parent="Spider/Body"]
+script = ExtResource("13_ikb7q")
+src = SubResource("Resource_gncsa")
+local_rotation_offset = -30.0
+inverted = true
+attempts = 10
+
+[node name="left_ray4" type="Node2D" parent="Spider/Body"]
+script = ExtResource("13_ikb7q")
+debug_enable = true
+src = SubResource("Resource_gncsa")
+local_rotation_offset = -30.0
+inverted = true
+attempts = 10
+
+[node name="floor" type="Node2D" parent="."]
+position = Vector2(-19, -239)
+
+[node name="Floor" type="StaticBody2D" parent="floor"]
+position = Vector2(-15, 297)
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="floor/Floor"]
+position = Vector2(8, 0)
+shape = SubResource("RectangleShape2D_vifun")
+
+[node name="Floor2" type="StaticBody2D" parent="floor"]
+position = Vector2(364, 263)
+rotation = -0.186243
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="floor/Floor2"]
+shape = SubResource("RectangleShape2D_vifun")
+
+[node name="Floor3" type="StaticBody2D" parent="floor"]
+position = Vector2(668, 103)
+rotation = -0.82288
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="floor/Floor3"]
+shape = SubResource("RectangleShape2D_vifun")
+
+[node name="Floor4" type="StaticBody2D" parent="floor"]
+position = Vector2(804, -240)
+rotation = -1.5708
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="floor/Floor4"]
+shape = SubResource("RectangleShape2D_vifun")
+
+[node name="Floor5" type="StaticBody2D" parent="floor"]
+position = Vector2(649, -558)
+rotation = -2.47143
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="floor/Floor5"]
+shape = SubResource("RectangleShape2D_vifun")
+
+[node name="Floor6" type="StaticBody2D" parent="floor"]
+position = Vector2(296, -674)
+rotation = -3.18971
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="floor/Floor6"]
+shape = SubResource("RectangleShape2D_vifun")
+
+[node name="Floor7" type="StaticBody2D" parent="floor"]
+position = Vector2(-83, -581)
+rotation = -3.5771
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="floor/Floor7"]
+shape = SubResource("RectangleShape2D_vifun")
+
+[node name="Floor8" type="StaticBody2D" parent="floor"]
+position = Vector2(-375, -335)
+rotation = -4.10672
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="floor/Floor8"]
+shape = SubResource("RectangleShape2D_vifun")
+
+[node name="Floor9" type="StaticBody2D" parent="floor"]
+position = Vector2(-444, 17)
+rotation = -4.93491
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="floor/Floor9"]
+shape = SubResource("RectangleShape2D_vifun")
+
+[node name="Floor10" type="StaticBody2D" parent="floor"]
+position = Vector2(-300, 254)
+rotation = -5.85707
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="floor/Floor10"]
+shape = SubResource("RectangleShape2D_vifun")
+
+[node name="boxes" type="Node2D" parent="."]
+position = Vector2(-19, -239)
+
+[node name="box" type="StaticBody2D" parent="boxes"]
+position = Vector2(76, 159)
+rotation = 0.426114
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="boxes/box"]
+position = Vector2(74.3475, 105.723)
+shape = SubResource("RectangleShape2D_8t2ds")
+
+[node name="box2" type="StaticBody2D" parent="boxes"]
+position = Vector2(412, 118)
+rotation = 0.426114
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="boxes/box2"]
+position = Vector2(74.3475, 105.723)
+shape = SubResource("RectangleShape2D_8t2ds")
+
+[node name="box3" type="StaticBody2D" parent="boxes"]
+position = Vector2(-448, -41)
+rotation = 0.082054
+scale = Vector2(2.9769, 2.70495)
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="boxes/box3"]
+position = Vector2(74.3475, 105.723)
+shape = SubResource("RectangleShape2D_8t2ds")
+
+[node name="box4" type="StaticBody2D" parent="boxes"]
+position = Vector2(53, -30)
+rotation = 0.082054
+scale = Vector2(2.9769, 2.70495)
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="boxes/box4"]
+position = Vector2(74.3475, 105.723)
+shape = SubResource("RectangleShape2D_8t2ds")
+
+[node name="box5" type="StaticBody2D" parent="boxes"]
+position = Vector2(-206, -23)
+rotation = 0.082054
+scale = Vector2(2.9769, 2.70495)
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="boxes/box5"]
+position = Vector2(74.3475, 105.723)
+shape = SubResource("RectangleShape2D_8t2ds")
+
+[node name="box6" type="StaticBody2D" parent="boxes"]
+position = Vector2(401, -172)
+rotation = 0.082054
+scale = Vector2(2.9769, 2.70495)
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="boxes/box6"]
+position = Vector2(74.3475, 105.723)
+shape = SubResource("RectangleShape2D_8t2ds")
+
+[node name="box7" type="StaticBody2D" parent="boxes"]
+position = Vector2(586, -356)
+rotation = 0.082054
+scale = Vector2(2.9769, 2.70495)
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="boxes/box7"]
+position = Vector2(74.3475, 105.723)
+shape = SubResource("RectangleShape2D_8t2ds")
+
+[node name="box8" type="StaticBody2D" parent="boxes"]
+position = Vector2(-73, -112)
+rotation = -0.256541
+scale = Vector2(4.5339, 4.08533)
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="boxes/box8"]
+position = Vector2(74.3475, 105.723)
+shape = SubResource("RectangleShape2D_8t2ds")
+
+[node name="box9" type="StaticBody2D" parent="boxes"]
+position = Vector2(-264, -68)
+rotation = -0.256541
+scale = Vector2(4.5339, 4.08533)
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="boxes/box9"]
+position = Vector2(74.3475, 105.723)
+shape = SubResource("RectangleShape2D_8t2ds")
+
+[node name="box10" type="StaticBody2D" parent="boxes"]
+position = Vector2(-390, -40)
+rotation = -0.256541
+scale = Vector2(4.5339, 4.08533)
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="boxes/box10"]
+position = Vector2(74.3475, 105.723)
+shape = SubResource("RectangleShape2D_8t2ds")
+
+[node name="box11" type="StaticBody2D" parent="boxes"]
+position = Vector2(-539, -29)
+rotation = -0.256541
+scale = Vector2(4.5339, 4.08533)
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="boxes/box11"]
+position = Vector2(74.3475, 105.723)
+shape = SubResource("RectangleShape2D_8t2ds")
+
+[node name="box12" type="StaticBody2D" parent="boxes"]
+position = Vector2(-661, -32)
+rotation = -0.256541
+scale = Vector2(4.5339, 4.08533)
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="boxes/box12"]
+position = Vector2(74.3475, 105.723)
+shape = SubResource("RectangleShape2D_8t2ds")
+
+[node name="box13" type="StaticBody2D" parent="boxes"]
+position = Vector2(98, -176)
+rotation = -0.139909
+scale = Vector2(4.5339, 4.08533)
+collision_layer = 3
+collision_mask = 3
+
+[node name="Box" type="CollisionShape2D" parent="boxes/box13"]
+position = Vector2(74.3475, 105.723)
+shape = SubResource("RectangleShape2D_8t2ds")

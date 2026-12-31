@@ -1,0 +1,131 @@
+[gd_scene load_steps=16 format=3 uid="uid://ccl0didm5cskd"]
+
+[ext_resource type="Script" path="res://Entity/Player/PlayerScript.gd" id="1_6hwxj"]
+[ext_resource type="Texture2D" uid="uid://m1qjgnpg6qde" path="res://Art/Light Map.png" id="2_oaysu"]
+[ext_resource type="Script" path="res://World/Camera.gd" id="2_r2bcp"]
+[ext_resource type="Texture2D" uid="uid://dlp5hycmrjd2l" path="res://Art/Parasite/wizard.png" id="4_cyd16"]
+[ext_resource type="Texture2D" uid="uid://b3kyoey5qyvnf" path="res://Art/shadow fire.png" id="5_tpe6t"]
+[ext_resource type="Script" path="res://Entity/Player/SoundEffects.gd" id="6_d7ojt"]
+[ext_resource type="AudioStream" uid="uid://dpin854oi4g7k" path="res://Art/Sound/Background.wav" id="6_osx05"]
+[ext_resource type="Script" path="res://Art/Sound/MusicLoop.gd" id="7_w6yno"]
+[ext_resource type="AudioStream" uid="uid://w4fhxxwkeb60" path="res://Art/Sound/Tension.wav" id="8_vhxp7"]
+[ext_resource type="AudioStream" uid="uid://bt6ejxdjvl7eg" path="res://Art/Sound/heartbtea.wav" id="10_1c2o7"]
+[ext_resource type="Script" path="res://Entity/Player/DeleteSound.gd" id="11_uki0l"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1broh"]
+radius = 8.0
+
+[sub_resource type="Animation" id="Animation_44d60"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ShadowFire:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_vwpju"]
+resource_name = "fire"
+length = 0.3
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ShadowFire:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [0, 1, 2]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_g7tdo"]
+_data = {
+"RESET": SubResource("Animation_44d60"),
+"fire": SubResource("Animation_vwpju")
+}
+
+[node name="Player" type="RigidBody2D"]
+mass = 0.1
+gravity_scale = 0.0
+lock_rotation = true
+linear_damp = 10.0
+script = ExtResource("1_6hwxj")
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_1broh")
+
+[node name="Light" type="PointLight2D" parent="."]
+shadow_color = Color(0.0627451, 0.152941, 0.2, 0.0980392)
+shadow_filter = 2
+texture = ExtResource("2_oaysu")
+texture_scale = 1.3
+
+[node name="Camera" type="Camera2D" parent="."]
+zoom = Vector2(2, 2)
+position_smoothing_enabled = true
+script = ExtResource("2_r2bcp")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+scale = Vector2(1.8, 1.8)
+texture = ExtResource("4_cyd16")
+hframes = 8
+
+[node name="Background" type="Polygon2D" parent="."]
+z_index = -30
+position = Vector2(-14, 6)
+polygon = PackedVector2Array(-1610, 5247, 2002, 5197, 1806, -6169, -1433, -6157)
+
+[node name="Darkness" type="CanvasModulate" parent="."]
+color = Color(0.0289095, 0.00655675, 0.0612528, 1)
+
+[node name="ShadowFire" type="Sprite2D" parent="."]
+visible = false
+z_index = -1
+position = Vector2(0, -8)
+scale = Vector2(4, 4)
+texture = ExtResource("5_tpe6t")
+hframes = 3
+
+[node name="Anim" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_g7tdo")
+}
+speed_scale = 0.4
+
+[node name="Music" type="Node" parent="."]
+script = ExtResource("6_d7ojt")
+
+[node name="Background" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("6_osx05")
+volume_db = -20.0
+autoplay = true
+bus = &"Music"
+script = ExtResource("7_w6yno")
+
+[node name="Tension" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("8_vhxp7")
+volume_db = -20.0
+autoplay = true
+bus = &"Music"
+script = ExtResource("7_w6yno")
+
+[node name="SoundEffects" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("10_1c2o7")
+volume_db = 10.0
+pitch_scale = 0.5
+max_polyphony = 5
+bus = &"Game"
+script = ExtResource("11_uki0l")
+
+[connection signal="finished" from="Music/Background" to="Music/Background" method="_on_finished"]
+[connection signal="finished" from="Music/Tension" to="Music/Tension" method="_on_finished"]
+[connection signal="finished" from="Music/SoundEffects" to="Music/SoundEffects" method="_on_finished"]

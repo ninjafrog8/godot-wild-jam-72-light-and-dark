@@ -1,0 +1,31 @@
+[gd_scene load_steps=5 format=3 uid="uid://7f013owxpes3"]
+
+[ext_resource type="Script" path="res://Entity/Enemy/EnemyScript.gd" id="1_jotqc"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_nod3l"]
+friction = 0.0
+bounce = 0.5
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_720sw"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3k1dj"]
+radius = 15.0
+
+[node name="Enemy" type="RigidBody2D"]
+mass = 0.1
+physics_material_override = SubResource("PhysicsMaterial_nod3l")
+gravity_scale = 0.0
+script = ExtResource("1_jotqc")
+
+[node name="Navigation" type="NavigationAgent2D" parent="."]
+path_desired_distance = 50.0
+path_postprocessing = 1
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_720sw")
+
+[node name="Area" type="Area2D" parent="."]
+visible = false
+
+[node name="Collision" type="CollisionShape2D" parent="Area"]
+shape = SubResource("CircleShape2D_3k1dj")

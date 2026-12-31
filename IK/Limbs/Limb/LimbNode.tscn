@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://bpf870g33rbb6"]
+
+[ext_resource type="Script" path="res://IK/Limbs/Limb/LimbObject.gd" id="1_5li40"]
+
+[node name="LimbNode" type="RigidBody2D"]
+position = Vector2(217, 142)
+script = ExtResource("1_5li40")

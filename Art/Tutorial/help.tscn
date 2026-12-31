@@ -1,0 +1,187 @@
+[gd_scene load_steps=14 format=3 uid="uid://bmjyhivdrdc7c"]
+
+[ext_resource type="Script" path="res://Art/Tutorial/Help.gd" id="1_1oli6"]
+[ext_resource type="Texture2D" uid="uid://bc47wsqycgop3" path="res://Art/Tutorial/movement_img.PNG" id="2_6xr4m"]
+[ext_resource type="Texture2D" uid="uid://bajpsyul5dkay" path="res://Art/Tutorial/dash.PNG" id="2_ydtxo"]
+[ext_resource type="Texture2D" uid="uid://cl6rp2qcet8th" path="res://Art/Tutorial/aswd3.png" id="3_hntlx"]
+[ext_resource type="Texture2D" uid="uid://b5k4k5hbyqj7d" path="res://Art/Tutorial/before select spell.PNG" id="4_650hx"]
+[ext_resource type="LabelSettings" uid="uid://c00d6phykfcja" path="res://Art/Font/font.tres" id="4_kekxq"]
+[ext_resource type="Texture2D" uid="uid://cicjcyrcahll5" path="res://Art/Tutorial/spacebar.png" id="5_gba3w"]
+[ext_resource type="Texture2D" uid="uid://c2j4bs3clobyc" path="res://Art/Tutorial/select spell.PNG" id="5_ns7rr"]
+[ext_resource type="Texture2D" uid="uid://dosecblorweve" path="res://Art/Tutorial/after spell.PNG" id="7_7aqgx"]
+[ext_resource type="Texture2D" uid="uid://c0657dbdyashb" path="res://Art/Tutorial/mouse click.png" id="8_5sddq"]
+[ext_resource type="Texture2D" uid="uid://sapp7lc7unon" path="res://Art/Tutorial/aswd2.png" id="10_wmdn8"]
+[ext_resource type="Texture2D" uid="uid://b4dd6oy3kgwls" path="res://Art/Tutorial/mouse no_click.png" id="12_s07gc"]
+[ext_resource type="Texture2D" uid="uid://5553mowu1vv6" path="res://Art/Tutorial/arrow_symbol.png" id="13_m4wg4"]
+
+[node name="Help" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_1oli6")
+
+[node name="CenterContainer" type="Control" parent="."]
+layout_mode = 1
+anchor_left = 0.1
+anchor_top = 0.1
+anchor_right = 0.9
+anchor_bottom = 0.9
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TabContainer" type="TabContainer" parent="CenterContainer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+current_tab = 0
+tabs_visible = false
+
+[node name="Movement" type="TextureRect" parent="CenterContainer/TabContainer"]
+layout_mode = 2
+texture = ExtResource("2_6xr4m")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="CenterContainer/TabContainer/Movement"]
+position = Vector2(67, 65)
+scale = Vector2(3, 3)
+texture = ExtResource("3_hntlx")
+
+[node name="Label" type="Label" parent="CenterContainer/TabContainer/Movement"]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 121.0
+offset_right = 109.0
+offset_bottom = 156.0
+text = "ASWD to 
+move"
+label_settings = ExtResource("4_kekxq")
+horizontal_alignment = 1
+
+[node name="Dash" type="TextureRect" parent="CenterContainer/TabContainer"]
+visible = false
+layout_mode = 2
+texture = ExtResource("2_ydtxo")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="CenterContainer/TabContainer/Dash"]
+z_index = 1
+position = Vector2(302, 87)
+scale = Vector2(3, 3)
+texture = ExtResource("5_gba3w")
+
+[node name="Label" type="Label" parent="CenterContainer/TabContainer/Dash"]
+layout_mode = 0
+offset_left = 262.0
+offset_top = 67.0
+offset_right = 348.0
+offset_bottom = 90.0
+text = "Space to dash"
+label_settings = ExtResource("4_kekxq")
+
+[node name="Spell Select" type="TextureRect" parent="CenterContainer/TabContainer"]
+visible = false
+layout_mode = 2
+texture = ExtResource("4_650hx")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 2
+
+[node name="Label" type="Label" parent="CenterContainer/TabContainer/Spell Select"]
+layout_mode = 0
+offset_left = 337.0
+offset_top = 105.0
+offset_right = 427.0
+offset_bottom = 128.0
+text = "Hold left click
+to open spells"
+label_settings = ExtResource("4_kekxq")
+
+[node name="Sprite2D" type="Sprite2D" parent="CenterContainer/TabContainer/Spell Select"]
+position = Vector2(379, 167)
+scale = Vector2(3, 3)
+texture = ExtResource("8_5sddq")
+
+[node name="Spell Select2" type="TextureRect" parent="CenterContainer/TabContainer"]
+visible = false
+layout_mode = 2
+texture = ExtResource("5_ns7rr")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="CenterContainer/TabContainer/Spell Select2"]
+position = Vector2(409, 233)
+scale = Vector2(2, 2)
+texture = ExtResource("8_5sddq")
+
+[node name="Label2" type="Label" parent="CenterContainer/TabContainer/Spell Select2"]
+layout_mode = 0
+offset_left = 360.0
+offset_top = 50.0
+offset_right = 450.0
+offset_bottom = 85.0
+text = "Select spell 
+with ASWD"
+label_settings = ExtResource("4_kekxq")
+horizontal_alignment = 1
+
+[node name="Sprite2D2" type="Sprite2D" parent="CenterContainer/TabContainer/Spell Select2"]
+position = Vector2(406, 131)
+scale = Vector2(3, 3)
+texture = ExtResource("10_wmdn8")
+
+[node name="Spell Select3" type="TextureRect" parent="CenterContainer/TabContainer"]
+visible = false
+layout_mode = 2
+texture = ExtResource("7_7aqgx")
+expand_mode = 3
+stretch_mode = 6
+metadata/_tab_index = 4
+
+[node name="Sprite2D" type="Sprite2D" parent="CenterContainer/TabContainer/Spell Select3"]
+position = Vector2(408, 227)
+scale = Vector2(3, 3)
+texture = ExtResource("12_s07gc")
+
+[node name="Label2" type="Label" parent="CenterContainer/TabContainer/Spell Select3"]
+layout_mode = 0
+offset_left = 363.0
+offset_top = 153.0
+offset_right = 453.0
+offset_bottom = 188.0
+text = "Release left 
+click to shoot"
+label_settings = ExtResource("4_kekxq")
+horizontal_alignment = 1
+
+[node name="Sprite2D2" type="Sprite2D" parent="CenterContainer/TabContainer/Spell Select3"]
+position = Vector2(408, 94)
+scale = Vector2(3, 3)
+texture = ExtResource("10_wmdn8")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(610, 178)
+scale = Vector2(4, 4)
+texture = ExtResource("13_m4wg4")
+
+[node name="Back" type="ColorRect" parent="."]
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.286275, 0.352941, 0.443137, 1)

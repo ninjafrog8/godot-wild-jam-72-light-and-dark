@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://eixu4tgqp7p6"]
+
+[ext_resource type="Script" path="res://IK/Limbs/Limb/IK Limb/AbstractIKObject.gd" id="1_m0sjo"]
+
+[node name="AbstractIKNode" type="RigidBody2D"]
+script = ExtResource("1_m0sjo")
